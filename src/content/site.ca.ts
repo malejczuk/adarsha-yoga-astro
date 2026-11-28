@@ -306,7 +306,7 @@ export const colaboradoresCopy: typeof es.colaboradoresCopy = {
   pricesHeading: "Sessions de Moviment i Consciència Pèlvica",
   prices: [
     "Sessió solta grupal: 35 €",
-    "Sessió individual: 50 €",
+    "Sessió individual: 60 €",
     "Quota trimestral de 2 sessions al mes: 150 €",
     "Quota trimestral de 4 sessions al mes: 300 €",
   ],
