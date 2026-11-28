@@ -9,7 +9,11 @@ import { alternatesFor, htmlLang, langs } from "./src/i18n.ts";
 export default defineConfig({
   output: "static",
   site: "https://adarshayoga.es",
-  adapter: cloudflare(),
+  // Every page is prerendered, so the site needs neither of the adapter's
+  // runtime services: images are optimised at build time rather than by
+  // Cloudflare Images, and there is no KV-backed session store.
+  adapter: cloudflare({ imageService: "compile" }),
+  session: false,
   integrations: [
     sitemap({
       // Each page lists its twin in the other language, as the hreflang links

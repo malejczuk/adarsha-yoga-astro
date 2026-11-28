@@ -5,13 +5,15 @@
   "observability": {
     "enabled": true
   },
-  "main": "dist/_worker.js/index.js",
+  // The adapter's own entry; since @astrojs/cloudflare 13 the build runs
+  // through Cloudflare's Vite plugin, which writes the deploy config and the
+  // assets folder itself.
+  "main": "@astrojs/cloudflare/entrypoints/server",
   "compatibility_flags": [
     "global_fetch_strictly_public",
     "nodejs_compat"
   ],
   "assets": {
-    "binding": "ASSETS",
-    "directory": "dist"
+    "binding": "ASSETS"
   }
 }
