@@ -1,15 +1,5 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
-import { oficinaCopy, images } from "../content/site";
+// The page itself is src/views/OficinaPage.astro, shared with its Catalan twin.
+import OficinaPage from "../views/OficinaPage.astro";
 ---
-
-<BaseLayout title={oficinaCopy.pageTitle} description={oficinaCopy.description}>
-  <section class="office-section">
-    <img class="office-image" src={images.yogaOffice2.src} alt={oficinaCopy.imageAlt} />
-    <div class="office-copy">
-      <h1>{oficinaCopy.heading}</h1>
-      {oficinaCopy.body.map((item) => <p>{item}</p>)}
-      <a class="btn-outline" href={oficinaCopy.ctaHref}>{oficinaCopy.cta}</a>
-    </div>
-  </section>
-</BaseLayout>
+<OficinaPage lang="es" />

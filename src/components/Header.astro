@@ -1,17 +1,27 @@
 ---
-import { images, navItems, siteMeta } from "../content/site";
+import { images } from "../content/site";
+import { copy } from "../content";
+import { alternatesFor, htmlLang, langNames, langs, routes, type Lang } from "../i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { navItems, siteMeta } = copy[lang];
 
 const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
 const isCurrent = (href: string) => {
   const path = href.replace(/\/$/, "") || "/";
   return currentPath === path;
 };
+
+// ES / CA: this page in each language. A page missing from the routes table
+// in src/i18n.ts sends the other language to its home page.
+const alternates = alternatesFor(Astro.url.pathname) ?? routes.home;
 ---
 
 <header>
   <div class="site-header">
   <nav class="container nav" aria-label={siteMeta.navigationLabel}>
-    <a class="brand" href="/" aria-label={siteMeta.homeLabel}>
+    <a class="brand" href={routes.home[lang]} aria-label={siteMeta.homeLabel}>
       <img src={images.logo.src} alt={siteMeta.name} width={images.logo.width} height={images.logo.height} />
     </a>
     <div class="nav-links">
@@ -20,5 +30,21 @@ const isCurrent = (href: string) => {
       ))}
     </div>
   </nav>
+  {/* Each language's link is named in that language, so a screen reader
+      reads "Català" in Catalan on the Spanish page and the other way round. */}
+  <div class="lang-switch" role="group" aria-label={siteMeta.languageLabel}>
+    {langs.map((l, index) => (
+      <>
+        {index > 0 && <span aria-hidden="true">/</span>}
+        <a
+          href={alternates[l]}
+          hreflang={htmlLang[l]}
+          lang={htmlLang[l]}
+          aria-label={langNames[l]}
+          aria-current={l === lang ? "page" : undefined}
+        >{l.toUpperCase()}</a>
+      </>
+    ))}
+  </div>
   </div>
 </header>

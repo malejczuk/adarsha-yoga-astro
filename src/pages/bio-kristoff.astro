@@ -1,27 +1,5 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
-import { bioCopy } from "../content/site";
-
-const bio = bioCopy.kristoff;
+// The page itself is src/views/BioKristoffPage.astro, shared with its Catalan twin.
+import BioKristoffPage from "../views/BioKristoffPage.astro";
 ---
-<BaseLayout title={bio.pageTitle} description={bio.description}>
-  <article class="bio-page bio-page-centred bio-page-kristoff">
-    {bio.sections.map((section, index) => (
-      <section class:list={["bio-section", { "bio-section-reverse": index % 2 === 1 }]}>
-        <div class="bio-copy">
-          {index === 0 && <h1>{bio.heading}</h1>}
-          {section.paragraphs.map((item) => <p>{item}</p>)}
-        </div>
-        <img src={section.image.src} alt={section.imageAlt} />
-      </section>
-    ))}
-    <div class="bio-links">
-      <a href={bio.website.href}>{bio.website.label}</a>
-      <a href={bio.instagram.href}>{bio.instagram.label}</a>
-    </div>
-    <section class="bio-english" lang="en">
-      <h2>{bio.english.heading} <span>{bio.english.headingNote}</span></h2>
-      {bio.english.paragraphs.map((item) => <p>{item}</p>)}
-    </section>
-  </article>
-</BaseLayout>
+<BioKristoffPage lang="es" />

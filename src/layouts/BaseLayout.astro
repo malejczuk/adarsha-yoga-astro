@@ -3,9 +3,18 @@ import Banner from "../components/Banner.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import StructuredData from "../components/StructuredData.astro";
-import { siteMeta } from "../content/site";
+import { copy } from "../content";
+import { alternatesFor, defaultLang, htmlLang, langs, ogLocale, type Lang } from "../i18n";
 import "../styles/global.css";
 
+interface Props {
+  lang: Lang;
+  title?: string;
+  description?: string;
+}
+
+const { lang } = Astro.props;
+const { siteMeta } = copy[lang];
 const {
   title = siteMeta.defaultTitle,
   description = siteMeta.description,
@@ -15,28 +24,47 @@ const {
 // and the booking widget appends query strings, so every page says plainly
 // which URL is the real one. Astro.site is set in astro.config.mjs.
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+// The same page in each language, for hreflang. x-default is the Spanish one,
+// which is what the site was before it had a Catalan version.
+const alternates = alternatesFor(Astro.url.pathname);
+const absolute = (path: string) => new URL(path, Astro.site).href;
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang={htmlLang[lang]}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {alternates && (
+      <>
+        {langs.map((l) => <link rel="alternate" hreflang={htmlLang[l]} href={absolute(alternates[l])} />)}
+        <link rel="alternate" hreflang="x-default" href={absolute(alternates[defaultLang])} />
+      </>
+    )}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={siteMeta.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={absolute(siteMeta.ogImage)} />
+    <meta property="og:locale" content={ogLocale[lang]} />
+    {langs.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={ogLocale[l]} />)}
     <!-- ?v= busts the browser's icon cache, which ignores Cache-Control.
          Bump it whenever favicon.png changes. -->
     <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=3" />
     <link rel="apple-touch-icon" href="/favicon.png?v=3" />
     <title>{title}</title>
-    <StructuredData />
+    <StructuredData lang={lang} />
   </head>
   <body>
-    <Banner />
-    <Header />
+    <Banner lang={lang} />
+    <Header lang={lang} />
     <main>
       <slot />
     </main>
-    <Footer />
+    <Footer lang={lang} />
   </body>
 </html>

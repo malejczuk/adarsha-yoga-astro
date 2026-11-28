@@ -1,0 +1,40 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { copy } from "../content";
+import type { Lang } from "../i18n";
+import { images } from "../content/site";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { contact, espacioCopy } = copy[lang];
+---
+
+<BaseLayout lang={lang} title={espacioCopy.pageTitle} description={espacioCopy.description}>
+  <section class="space-title">
+    <h1>{espacioCopy.heading}</h1>
+  </section>
+  <img class="space-hero" src={images.studioWide.src} alt={espacioCopy.heroAlt} />
+  <section class="space-main">
+    <div class="container">
+      <div class="space-copy">
+        {espacioCopy.body.map((item) => <p>{item}</p>)}
+        <ul>{espacioCopy.uses.map((item) => <li>{item}</li>)}</ul>
+        <p class="email">{espacioCopy.emailPrefix} <a href={`mailto:${contact.email}?subject=${espacioCopy.emailSubject}`}>{contact.email}</a> {espacioCopy.emailSuffix}</p>
+      </div>
+      <div class="space-pair">
+        <img src={images.studioShelf.src} alt={espacioCopy.shelfAlt} />
+        <img src={images.studioTall.src} alt={espacioCopy.tallAlt} />
+      </div>
+    </div>
+  </section>
+  <section class="space-details">
+    <div class="container space-details-inner">
+      <img src={images.studioDetail.src} alt={espacioCopy.detailAlt} />
+      <div>
+        <h2>{espacioCopy.details.addressHeading}</h2><p>{espacioCopy.details.addressLines.map((line) => <>{line}<br /></>)}</p>
+        <h2>{espacioCopy.details.contactHeading}</h2><p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>
+        <h2>{espacioCopy.details.visitsHeading}</h2>{espacioCopy.visits.map((item) => <p>{item}</p>)}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

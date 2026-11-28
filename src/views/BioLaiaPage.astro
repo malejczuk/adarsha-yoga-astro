@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { copy } from "../content";
+import type { Lang } from "../i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const bio = copy[lang].bioCopy.laia;
+---
+<BaseLayout lang={lang} title={bio.pageTitle} description={bio.description}>
+  <article class="bio-page">
+    {bio.sections.map((section, index) => (
+      <section class:list={["bio-section", { "bio-section-reverse": index % 2 === 1 }]}>
+        <div class="bio-copy">
+          {index === 0 && <h1>{bio.heading}</h1>}
+          {section.paragraphs.map((item) => <p>{item}</p>)}
+        </div>
+        <img src={section.image.src} alt={section.imageAlt} />
+      </section>
+    ))}
+    <div class="bio-links">
+      <h2>{bio.signoff}</h2>
+      <a href={bio.instagram.href}>{bio.instagram.label}</a>
+    </div>
+  </article>
+</BaseLayout>

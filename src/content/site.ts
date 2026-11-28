@@ -53,6 +53,8 @@ export const siteMeta = {
   description: "Adarsha Yoga es un estudio de yoga de barrio en Barcelona, junto al metro Verdaguer. Clases grupales, sesiones particulares, yoga en la oficina y alquiler de sala.",
   navigationLabel: "Navegación principal",
   homeLabel: "Adarsha Yoga inicio",
+  // The ES / CA switcher in the header.
+  languageLabel: "Idioma",
   copyright: "© Adarsha Yoga 2026",
   // Served from public/, so its URL stays the same across builds and the
   // JSON-LD can point at it with an absolute address.
@@ -85,6 +87,8 @@ export const contact = {
   instagram: { prefix: "Instagram:", label: "@adarshayoga.bcn", href: "https://www.instagram.com/adarshayoga.bcn/" },
   // Above the photo on /contacto/.
   signoff: "Un abrazo de Laia y Kristoff, Adarsha Yoga",
+  photoAlt: "Profesores de Adarsha Yoga sentados juntos en la sala",
+  mapTitle: "Mapa de Adarsha Yoga",
   mapUrl: "https://www.google.com/maps?q=Adarsha%20Yoga%2C%20Carrer%20de%20Girona%20166%2C%20Barcelona&output=embed",
   mapLink: "https://www.google.com/maps/search/?api=1&query=Adarsha+Yoga%2C+Carrer+de+Girona+166%2C+Barcelona",
 };
@@ -172,6 +176,7 @@ export const homeCopy = {
   ],
   scheduleCta: "HORARIO",
   scheduleHref: "/horario/#horario",
+  heroAlt: "Práctica de yoga en Adarsha Yoga",
   practiceHeading: "¿Cómo te gustaría practicar?",
   practiceOptions: [
     { title: "Clases grupales", body: "Hatha Vinyasa, Yin somático, Yoga Integral, Fuerza y Movilidad y más.", cta: "Ver clases", href: "/yoga/#clases", image: homeGroup, alt: "Clases grupales de yoga en Adarsha Yoga, Barcelona" },
@@ -187,6 +192,7 @@ export const homeCopy = {
   ],
   alsoCta: "Raquel — Conciencia Pélvica",
   alsoHref: "/colaboradores/",
+  alsoImageAlt: "Movimiento y conciencia pélvica",
 };
 
 export const horarioCopy = {
@@ -194,6 +200,7 @@ export const horarioCopy = {
   pageTitle: "Horario y reservas de clases de yoga | Adarsha Yoga",
   description:
     "Consulta el horario semanal de clases de yoga en Adarsha Yoga y reserva tu plaza online. Junto al metro Verdaguer, en Barcelona.",
+  photoAlt: "Práctica de yoga en la sala de Adarsha Yoga, Barcelona",
 };
 
 // /eventos/ is the workshops, talleres and formaciones that are not part of
@@ -216,6 +223,11 @@ export const yogaCopy = {
     "Clases de Hatha Vinyasa, Yin Yoga y Yoga Integral en Barcelona, junto al metro Verdaguer. Yoga como práctica: ajustes físicos, clases que se adaptan a ti y progresión.",
       introTitle: "¿Qué nos hace diferentes?",
   introQuestion: "¿Estás buscando un estudio donde sentirte como en casa?",
+  // The photos beside the pillars, behind the class list and beside the
+  // membership list.
+  practiceAlt: "Práctica de yoga en la sala de Adarsha Yoga, Barcelona",
+  groupClassAlt: "Clase grupal de yoga en Adarsha Yoga, Barcelona",
+  membershipAlt: "Práctica de yoga en la sala de Adarsha Yoga, Barcelona",
   // Copy still to come is left in [brackets], as the refresh brief has it, and
   // shows on the page as it stands. Search for "[" in this object to find it.
   pillars: [
@@ -414,6 +426,12 @@ export const espacioCopy = {
   ],
   emailPrefix: "Escríbenos en",
   emailSuffix: "para reservas y más info.",
+  // The subject line the email link fills in.
+  emailSubject: "Alquiler sala",
+  heroAlt: "Adarsha Yoga",
+  shelfAlt: "Material de yoga en Adarsha Yoga",
+  tallAlt: "Luz natural en Adarsha Yoga",
+  detailAlt: "Detalle del estudio",
   details: {
     addressHeading: "Dirección",
     addressLines: ["Calle Girona 166, entresuelo 3", "Barcelona"],
@@ -452,6 +470,8 @@ export const colaboradoresCopy = {
     "Cuota trimestral de 2 sesiones al mes: 150\u00a0€",
     "Cuota trimestral de 4 sesiones al mes: 300\u00a0€",
   ],
+  mainAlt: "Sesión de movimiento y conciencia pélvica",
+  personalAlt: "Acompañamiento personalizado",
   personalizedHeading: "Acompañamiento personalizado",
   personalizedLead: "La constancia es la clave para liberar bloqueos, ganar movilidad y sentir cambios reales.",
   personalizedIntro: "Si buscas un espacio más íntimo o trabajar de forma específica en tus necesidades, también ofrecemos:",

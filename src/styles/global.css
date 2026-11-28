@@ -76,6 +76,13 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 .nav-links { display: flex; gap: 26px; margin-top: 43px; font-size: 14px; line-height: 1; }
 .nav-links a { text-decoration: none; color: #000; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { text-decoration: underline; }
+/* ES / CA, in the header's top right corner, lined up with the page's right
+   edge. Smaller than the nav and set the same way: plain black, the current
+   language underlined, as the current page is in the nav. */
+.site-header { position: relative; }
+.lang-switch { position: absolute; top: 20px; right: max(20px, calc((100% - var(--page)) / 2)); display: flex; align-items: center; gap: 6px; font-size: 12px; line-height: 1; letter-spacing: .08em; color: #000; }
+.lang-switch a { padding: 4px 0; color: #000; text-decoration: none; }
+.lang-switch a:hover, .lang-switch a[aria-current="page"] { text-decoration: underline; }
 
 .site-footer { padding: 54px 0 0; background: var(--brown); color: #fff; font-size: 14px; }
 .footer-inner { display: grid; gap: 34px; }
@@ -537,6 +544,7 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
   .brand { margin-top: 24px; }
   .brand img { height: 78px; }
   .nav-links { max-width: 350px; justify-content: center; flex-wrap: wrap; gap: 15px 24px; margin: 28px 0 30px; }
+  .lang-switch { top: 14px; right: 16px; }
   .site-footer { padding-top: 42px; }
   .footer-inner { gap: 28px; }
   .footer-tagline { font-size: 19px; }

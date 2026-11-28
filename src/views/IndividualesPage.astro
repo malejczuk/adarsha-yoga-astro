@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { copy } from "../content";
+import type { Lang } from "../i18n";
+import { images } from "../content/site";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { individualesCopy } = copy[lang];
+---
+
+<BaseLayout lang={lang} title={individualesCopy.pageTitle} description={individualesCopy.description}>
+  <section class="individual-section">
+    <div class="individual-copy">
+      <h1>{individualesCopy.heading}</h1>
+      <p>{individualesCopy.intro}</p>
+      <ul class="individual-list">{individualesCopy.options.map((item) => <li><strong>{item.title}:</strong> {item.body}</li>)}</ul>
+      <p>{individualesCopy.closing}</p>
+    </div>
+    <img src={images.individualSession.src} alt={individualesCopy.imageAlt} />
+  </section>
+</BaseLayout>

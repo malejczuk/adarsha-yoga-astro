@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { copy } from "../content";
+import type { Lang } from "../i18n";
+import { images } from "../content/site";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { contact } = copy[lang];
+---
+
+<BaseLayout lang={lang} title={contact.pageTitle} description={contact.description}>
+  <section id="contacto" class="page-title-band">
+    <h1>{contact.heading}</h1>
+  </section>
+
+  <section class="contact-page">
+    <div class="contact-columns">
+      <div class="contact-column"><h2>{contact.addressHeading}</h2><p>{contact.addressLines.map((line) => <>{line}<br /></>)}</p></div>
+      <div class="contact-column"><h2>{contact.contactHeading}</h2><p>{contact.intro}<br /><a href={`mailto:${contact.email}`}>{contact.email}</a><br /><span class="contact-instagram">{contact.instagram.prefix} <a href={contact.instagram.href}>{contact.instagram.label}</a></span></p></div>
+    </div>
+    <p class="contact-signoff">{contact.signoff}</p>
+    <img class="contact-portrait" src={images.contactPhoto.src} alt={contact.photoAlt} />
+    <iframe class="map-frame" title={contact.mapTitle} loading="lazy" src={contact.mapUrl}></iframe>
+  </section>
+</BaseLayout>

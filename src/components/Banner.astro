@@ -1,5 +1,9 @@
 ---
-import { bannerCopy } from "../content/site";
+import { copy } from "../content";
+import type { Lang } from "../i18n";
+
+interface Props { lang: Lang }
+const { bannerCopy } = copy[Astro.props.lang];
 ---
 
 <aside class="site-banner">

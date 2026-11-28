@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { copy } from "../content";
+import type { Lang } from "../i18n";
+import { images } from "../content/site";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { oficinaCopy } = copy[lang];
+---
+
+<BaseLayout lang={lang} title={oficinaCopy.pageTitle} description={oficinaCopy.description}>
+  <section class="office-section">
+    <img class="office-image" src={images.yogaOffice2.src} alt={oficinaCopy.imageAlt} />
+    <div class="office-copy">
+      <h1>{oficinaCopy.heading}</h1>
+      {oficinaCopy.body.map((item) => <p>{item}</p>)}
+      <a class="btn-outline" href={oficinaCopy.ctaHref}>{oficinaCopy.cta}</a>
+    </div>
+  </section>
+</BaseLayout>

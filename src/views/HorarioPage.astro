@@ -1,0 +1,77 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { copy } from "../content";
+import type { Lang } from "../i18n";
+import { externalLinks, images } from "../content/site";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+// The widget has no Catalan. Left to itself it follows <html lang>, and failing
+// that the browser's language, so on a Catalan page it would show in whatever
+// the visitor's browser speaks. Spanish is the closer of the two for them. The
+// Spanish page sets nothing, as before.
+const momoLocale = lang === "ca" ? "es" : undefined;
+const { horarioCopy } = copy[lang];
+---
+
+<BaseLayout lang={lang} title={horarioCopy.pageTitle} description={horarioCopy.description}>
+  <section class="page-title-band" id="horario">
+    <h1>{horarioCopy.heading}</h1>
+  </section>
+
+  <section class="momo-schedule momo-schedule--compact" id="reserva">
+    <link
+      rel="stylesheet"
+      crossorigin="anonymous"
+      href="https://cdn.momo.yoga/plugins/schedule-integration/schedule.css"
+    />
+    <script
+      is:inline
+      type="module"
+      crossorigin="anonymous"
+      src="https://cdn.momo.yoga/plugins/schedule-integration/schedule.js"></script>
+    <div
+      data-momo-schedule={externalLinks.momoyoga}
+      data-momo-view-type="Weekly"
+      data-momo-show-teacher="true"
+      data-momo-show-teacher-filter="false"
+      data-momo-show-schedule-images="false"
+      data-momo-apply-colors="true"
+      data-momo-show-end-time="true"
+      data-momo-primary-color="#764329"
+      data-momo-locale={momoLocale}></div>
+  </section>
+
+  {/* A photo of the studio under the schedule, edge to edge. */}
+  <section class="horario-photo">
+    <img src={images.horarioPhoto.src} alt={horarioCopy.photoAlt} loading="lazy" />
+  </section>
+
+  <!-- The Momoyoga widget mounts late and grows by around a thousand pixels,
+       which drags every section below it past wherever the browser has already
+       jumped for a #hash. Re-run the jump as the widget settles, and stop the
+       moment the visitor scrolls for themselves. The jump is instant because
+       the page sets scroll-behavior: smooth, and an animated scroll would be
+       cancelled by the next correction. -->
+  <script is:inline>
+    (() => {
+      let target = null;
+      try { target = location.hash && document.querySelector(location.hash); } catch {}
+      if (!target) return;
+
+      let active = true;
+      const stop = () => { active = false; };
+      for (const event of ["wheel", "touchstart", "keydown"]) {
+        addEventListener(event, stop, { once: true, passive: true });
+      }
+
+      const settle = () => {
+        if (!active) return;
+        const drift = target.getBoundingClientRect().top;
+        if (Math.abs(drift) > 4) target.scrollIntoView({ behavior: "instant", block: "start" });
+      };
+      addEventListener("load", settle);
+      for (const delay of [500, 1500, 3000, 5000]) setTimeout(settle, delay);
+    })();
+  </script>
+</BaseLayout>

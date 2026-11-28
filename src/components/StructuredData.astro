@@ -6,7 +6,15 @@
 //
 // No review or rating markup: Google wants those collected on the site
 // itself, and the studio's reviews live on its Google Business Profile.
-import { contact, localBusiness, siteMeta } from "../content/site";
+import { localBusiness } from "../content/site";
+import { copy } from "../content";
+import { routes, type Lang } from "../i18n";
+
+// The same studio in either language: one @id, with the description, address
+// and home page in the language of the page it sits on.
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { contact, siteMeta } = copy[lang];
 
 const site = Astro.site!;
 
@@ -16,7 +24,7 @@ const schema = {
   "@id": localBusiness.id,
   name: siteMeta.name,
   description: siteMeta.description,
-  url: site.href,
+  url: new URL(routes.home[lang], site).href,
   image: new URL(siteMeta.ogImage, site).href,
   email: contact.email,
   priceRange: localBusiness.priceRange,

@@ -1,23 +1,5 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
-import { bioCopy } from "../content/site";
-
-const bio = bioCopy.laia;
+// The page itself is src/views/BioLaiaPage.astro, shared with its Catalan twin.
+import BioLaiaPage from "../views/BioLaiaPage.astro";
 ---
-<BaseLayout title={bio.pageTitle} description={bio.description}>
-  <article class="bio-page">
-    {bio.sections.map((section, index) => (
-      <section class:list={["bio-section", { "bio-section-reverse": index % 2 === 1 }]}>
-        <div class="bio-copy">
-          {index === 0 && <h1>{bio.heading}</h1>}
-          {section.paragraphs.map((item) => <p>{item}</p>)}
-        </div>
-        <img src={section.image.src} alt={section.imageAlt} />
-      </section>
-    ))}
-    <div class="bio-links">
-      <h2>{bio.signoff}</h2>
-      <a href={bio.instagram.href}>{bio.instagram.label}</a>
-    </div>
-  </article>
-</BaseLayout>
+<BioLaiaPage lang="es" />

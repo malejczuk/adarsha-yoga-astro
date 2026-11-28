@@ -1,5 +1,9 @@
 ---
-import { contact, footerCopy, siteMeta } from "../content/site";
+import { copy } from "../content";
+import type { Lang } from "../i18n";
+
+interface Props { lang: Lang }
+const { contact, footerCopy, siteMeta } = copy[Astro.props.lang];
 
 const { visit, contact: contactCol, follow } = footerCopy.columns;
 const reviews = footerCopy.googleReviews;

@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { copy } from "../content";
+import type { Lang } from "../i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { equipoCopy } = copy[lang];
+---
+
+<BaseLayout lang={lang} title={equipoCopy.pageTitle} description={equipoCopy.description}>
+  <section class="meaning-band">
+    <h1>{equipoCopy.name}</h1>
+    <p class="sanskrit">{equipoCopy.sanskrit}</p>
+    <p class="meaning">{equipoCopy.meaning.map((line) => <>{line}<br /></>)}</p>
+  </section>
+  <section class="team-section">
+    <div class="container">
+      <div class="team-intro">
+        <h2>{equipoCopy.heading}</h2>
+        <p>{equipoCopy.intro}</p>
+      </div>
+      <div class="team-grid">
+        {equipoCopy.members.map((member) => (
+          <article class="team-card">
+            <a href={member.href}><img src={member.image.src} alt={member.name} /></a>
+            <h3><a href={member.href}>{member.name}</a></h3>
+            <p>{member.role}{member.title && <><br />{member.title}</>}</p>
+          </article>
+        ))}
+      </div>
+      <p class="team-invite">{equipoCopy.invite}</p>
+    </div>
+  </section>
+</BaseLayout>
