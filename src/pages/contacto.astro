@@ -13,7 +13,8 @@ import { contact, images } from "../content/site";
       <div class="contact-column"><h2>{contact.addressHeading}</h2><p>{contact.addressLines.map((line) => <>{line}<br /></>)}</p></div>
       <div class="contact-column"><h2>{contact.contactHeading}</h2><p>{contact.intro}<br /><a href={`mailto:${contact.email}`}>{contact.email}</a><br /><span class="contact-instagram">{contact.instagram.prefix} <a href={contact.instagram.href}>{contact.instagram.label}</a></span></p></div>
     </div>
-    <img class="contact-portrait" src={images.contactPhoto.src} alt="Profesores de Adarsha Yoga sentados frente a frente en la sala" />
+    <p class="contact-signoff">{contact.signoff}</p>
+    <img class="contact-portrait" src={images.contactPhoto.src} alt="Profesores de Adarsha Yoga sentados juntos en la sala" />
     <iframe class="map-frame" title="Mapa de Adarsha Yoga" loading="lazy" src={contact.mapUrl}></iframe>
   </section>
 </BaseLayout>

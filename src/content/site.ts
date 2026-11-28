@@ -10,7 +10,7 @@ import yogaPractice from "../../edited/DE_02052_edit.jpg";
 // Beside "Qué incluye tu mensualidad" on /yoga/.
 import yogaMembership from "../../edited/DE_01780.jpg";
 // The photo on /contacto/.
-import contactPhoto from "../../edited/DE_01666.jpg";
+import contactPhoto from "../../edited/DE_01749.jpg";
 // The band under the schedule on /horario/.
 import horarioPhoto from "../../edited/DE_02162.jpg";
 // import homeHero from "../../edited/DE_02052_edit.jpg";
@@ -32,9 +32,9 @@ import equipoLaia from "../../assets/equipo-laia.avif";
 import equipoLaia1 from "../../assets/equipo-laia-1.avif";
 import equipoLaia2 from "../../assets/equipo-laia-2.avif";
 import equipoLaia3 from "../../assets/equipo-laia-3.avif";
-import kristoffBio1 from "../../assets/kristoff-bio-1.jpg";
-import kristoffBio2 from "../../assets/kristoff-bio-2.avif";
-import kristoffTeam from "../../assets/kristoff-team.jpg";
+import kristoffBio1 from "../../edited/DE_01959.jpg";
+import kristoffBio2 from "../../edited/DE_02469.jpg";
+import kristoffTeam from "../../edited/DE_02071.jpg";
 import equipoRaquel from "../../assets/equipo-raquel.avif";
 import colaboradoresMain from "../../assets/colaboradores-main.jpg";
 import colaboradoresPersonal from "../../assets/colaboradores-personal.jpg";
@@ -78,11 +78,13 @@ export const contact = {
     "Estudio de yoga en Calle Girona 166, Barcelona, junto al metro Verdaguer. Escríbenos a hello@adarshayoga.es y reserva tu primera clase con nosotros.",
   heading: "Contacto",
   addressHeading: "Dirección",
-  addressLines: ["Calle Girona 166", "Entresuelo 3a", "08037 Barcelona"],
+  addressLines: ["Calle Girona 166", "Entresuelo 3", "08037 Barcelona"],
   contactHeading: "Contacto",
   intro: "Ponte en contacto con nosotros enviándonos un mail :-)",
   email: "hello@adarshayoga.es",
   instagram: { prefix: "Instagram:", label: "@adarshayoga.bcn", href: "https://www.instagram.com/adarshayoga.bcn/" },
+  // Above the photo on /contacto/.
+  signoff: "Un abrazo de Laia y Kristoff, Adarsha Yoga",
   mapUrl: "https://www.google.com/maps?q=Adarsha%20Yoga%2C%20Carrer%20de%20Girona%20166%2C%20Barcelona&output=embed",
   mapLink: "https://www.google.com/maps/search/?api=1&query=Adarsha+Yoga%2C+Carrer+de+Girona+166%2C+Barcelona",
 };
@@ -170,11 +172,9 @@ export const homeCopy = {
   ],
   scheduleCta: "HORARIO",
   scheduleHref: "/horario/#horario",
-  reservaCta: "RESERVAS",
-  reservaHref: "/horario/#reserva",
   practiceHeading: "¿Cómo te gustaría practicar?",
   practiceOptions: [
-    { title: "Clases grupales", body: "Hatha Vinyasa, Yin somático, Yoga Integral, Fuerza y Movilidad y más.", cta: "Ver clases", href: "/yoga/", image: homeGroup, alt: "Clases grupales de yoga en Adarsha Yoga, Barcelona" },
+    { title: "Clases grupales", body: "Hatha Vinyasa, Yin somático, Yoga Integral, Fuerza y Movilidad y más.", cta: "Ver clases", href: "/yoga/#clases", image: homeGroup, alt: "Clases grupales de yoga en Adarsha Yoga, Barcelona" },
     { title: "Sesiones particulares", body: "Una sesión puntual o un acompañamiento continuo, a tu medida.", cta: "Saber más", href: "/sesiones-particulares/", image: homeIndividual, alt: "Sesión particular de yoga en Adarsha Yoga, Barcelona" },
     { title: "Yoga en la oficina", body: "Para equipos que pasan el día sentados.", cta: "Saber más", href: "/oficina/", image: homeOficina, alt: "Yoga en la oficina con Adarsha Yoga" },
   ],
@@ -260,7 +260,7 @@ export const yogaCopy = {
       id: "hatha-vinyasa",
       image: yogaHathaVinyasa,
       imageAlt: "Clase de Hatha Vinyasa en Adarsha Yoga, Barcelona",
-      title: "Hatha Vinyasa (nivel I y II)",
+      title: "Hatha Vinyasa I",
       body: "Una práctica dinámica y de mayor intensidad. Sincronizamos movimiento y respiración en secuencias fluidas que desafían la fuerza y la flexibilidad, para llevar tu práctica a otro nivel. Manteniendo la atención en la respiración, llevamos la mente a un estado de calma activa y profunda para fortalecer el sistema nervioso.",
     },
     {
@@ -268,8 +268,8 @@ export const yogaCopy = {
       // is Hatha Fuerza below. The three Spanish classes stay in Spanish.
       id: "dynamic-hatha",
       image: yogaHathaDinamico,
-      imageAlt: "Clase de Hatha dinámico en Adarsha Yoga, Barcelona",
-      title: "Dynamic Hatha (English)",
+      imageAlt: "Clase de Hatha Vinyasa II en Adarsha Yoga, Barcelona",
+      title: "Hatha Vinyasa II",
       body: "We move across dynamic sequences and slow holds to develop physical strength, awareness of posture and connection to the breath. We pay special attention to alignment, teaching your body to adapt and respond to each pose, so you can carry what you learn off the mat. Taught in English, all levels welcome.",
     },
     {
@@ -346,7 +346,7 @@ export const individualesCopy = {
   description:
     "Sesiones particulares de yoga en Barcelona: una sesión puntual o un programa de práctica personal, adaptados a tu cuerpo, tus ritmos y tus objetivos.",
   heading: "Sesiones particulares adaptadas a tu cuerpo",
-  intro: "Si buscas un acompañamiento exclusivo para integrar el yoga en tu vida según tus propios ritmos y objetivos, hemos diseñado dos formas de trabajar juntas/os.",
+  intro: "Si buscas un acompañamiento exclusivo para integrar el yoga en tu vida según tus propios ritmos y objetivos, hemos diseñado dos formas de trabajar juntos.",
   options: [
     { title: "Sesión Individual Estratégica", body: "Ideal para resolver dudas puntuales, si hay algun grupo de posturas que necesitas aprender de forma más profunda o diseñar una secuencia personalizada que puedas practicar de forma autónoma en casa." },
     { title: "Programa de Práctica Personal", body: "Un proceso de acompañamiento profundo con sesiones semanales o quincenales. Trabajaremos de forma constante en tus metas para que experimentes los beneficios del yoga de manera integral y consciente." },
@@ -531,7 +531,7 @@ export const bioCopy = {
     sections: [
       {
         image: kristoffBio1,
-        imageAlt: "Kristoff Malejczuk enseñando yoga",
+        imageAlt: "Kristoff Malejczuk en la postura de la rueda",
         paragraphs: [
           "En 2019 empecé a practicar yoga en la sede de Apple en California, por invitación de una amiga. A principios de 2021, el yoga asana se había convertido en mi única forma de ejercicio físico.",
           "En 2022 me uní a HAUM Studios en San Francisco. Mi práctica dio grandes saltos y pronto quise profundizar más. Esto me llevó a inscribirme en una formación de profesorado de 200 horas en Hatha Vinyasa con Danni Pomplun e Yvonne Kingsley, cofundadores de HAUM. Esta experiencia me abrió el corazón: ¡un profundo cambio de paradigma tras una vida operando desde la cabeza! Terminé la formación en 2023, y fue la chispa que me llevó a dejar mi trabajo de ingeniero a principios de 2024.",
@@ -539,7 +539,7 @@ export const bioCopy = {
       },
       {
         image: kristoffBio2,
-        imageAlt: "Kristoff Malejczuk practicando una inversión",
+        imageAlt: "Kristoff Malejczuk en una plancha lateral con la pierna elevada",
         paragraphs: [
           "Mi siguiente aventura fue un año mochileando por Latinoamérica. En 2025 me encontré con Gabriel, un alto ejemplo de Karma Yoga en forma de dueño de hostal en los Andes colombianos. Reconociéndolo como maestro, pasé un mes de servicio en su hostal, Yambolombia. Después me dirigí a la selva amazónica, donde conocí a otra gran maestra, la Madre Selva.",
           "En otoño de 2025 me mudé a Barcelona y empecé a practicar Hatha Yoga al estilo Mysore con Aleix Griñó. Desde 2026 doy clases con regularidad en Adarsha Yoga. En otoño de 2026 completé un retiro de meditación Vipassana de 10 días. Actualmente estoy cursando mi segunda formación de profesorado de 200 horas, en Viveka Yoga Shala, con sus cofundadores Aleix Griñó y Sebas Arbondo.",
