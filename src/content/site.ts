@@ -23,7 +23,7 @@ import homeIndividual from "../../assets/home-card-pies.jpg";
 import homeEcosystem from "../../assets/SWEARxEspai Adarsha-39.jpg";
 import homeOficina from "../../assets/home-card-manos.jpg";
 import yogaOffice2 from "../../assets/yoga-office-2.jpg";
-import yogaHathaVinyasa from "../../edited/DE_01891.jpg";
+import yogaHathaVinyasa from "../../edited/DE_01641.jpg";
 import yogaHathaDinamico from "../../edited/DE_02097.jpg";
 import yogaIntegral from "../../assets/SWEARxEspai Adarsha-50.jpg";
 import yogaYinSomatico from "../../edited/DE_02427.jpg";
@@ -447,7 +447,7 @@ export const colaboradoresCopy = {
   booking: { prefix: "Reservas:", email: "jarosraquel@gmail.com" },
   pricesHeading: "Sesiones de Movimiento y Conciencia Pélvica",
   prices: [
-    "Sesión suelta grupal: 35\u00a0€",
+    "Sesión suelta grupal: 60\u00a0€",
     "Sesión individual: 50\u00a0€",
     "Cuota trimestral de 2 sesiones al mes: 150\u00a0€",
     "Cuota trimestral de 4 sesiones al mes: 300\u00a0€",

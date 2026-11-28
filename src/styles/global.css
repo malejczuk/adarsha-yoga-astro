@@ -428,6 +428,10 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 .page-teaser h2 { font: 400 34px/1.25 var(--display); color: var(--brown); }
 .page-teaser p { max-width: 620px; margin: 25px auto 0; }
 .page-teaser .btn-outline { margin-top: 34px; }
+/* On the clay band (Yoga en la oficina) the button is see-through, like
+   "Comprar tu clase" in the prices band above it. */
+.page-teaser:not(.page-teaser-plain) .btn-outline { background: transparent; }
+.page-teaser:not(.page-teaser-plain) .btn-outline:hover { background: #000; }
 
 /* Equipo */
 .meaning-band { background: var(--clay); padding: 88px 20px 76px; text-align: center; }
