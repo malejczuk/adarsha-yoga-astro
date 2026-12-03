@@ -295,10 +295,10 @@ export const yogaCopy = {
   membershipTitle: "Qué incluye tu mensualidad",
   membership: [
     { title: "Tutoría inicial (30 min)", body: "Antes de empezar, una sesión individual para saber de dónde partes: lesiones, objetivos, qué buscas en la práctica." },
-    { title: "Comunidad", body: "Un domingo al mes nos encontramos para el Sunday Yoga Club. Primero practicamos; luego conectamos más allá de la esterilla con chai, conversación y galletas hechas en casa con mucho amor." },
-    { title: "Descuento en talleres", body: "Participación a precio reducido en talleres especiales para profundizar en posturas avanzadas y aspectos específicos de la práctica." },
+    { title: "Comunidad", body: "Un domingo al mes nos reunimos en el Sunday Yoga Club: primero una práctica creativa y después un rato para conectar con otros yoguis, con chai y galletas caseras." },
+    { title: "Descuento en talleres", body: "Precio reducido en nuestros talleres para profundizar en posturas avanzadas y en aspectos concretos de la práctica." },
     { title: "Sesión de seguimiento anual", body: "Una vez al año, 30 minutos para revisar tu práctica y profundizar." },
-    { title: "Material online", body: "[PLACEHOLDER]" },
+    { title: "Material online", body: "Clases grabadas para practicar desde casa durante las vacaciones de verano y Navidad. Con la cuota ilimitada, tienes acceso al material online todo el año." },
   ],
   prices: [
     {
