@@ -218,24 +218,24 @@ export const yogaCopy = {
   introQuestion: "¿Estás buscando un estudio donde sentirte como en casa?",
   // Copy still to come is left in [brackets], as the refresh brief has it, and
   // shows on the page as it stands. Search for "[" in this object to find it.
+  // In a pillar's body, **text** is shown in bold.
   pillars: [
     {
       title: "Primero, la base",
-      body: ["Empezamos por lo que muchas veces se pasa por alto: la alineación y la respiración. Aprendes a sentir qué músculo activar y qué tensión soltar y, con el tiempo, desarrollas más conexión con el cuerpo. Desde ahí, permite profundizar en la práctica con más autonomía, y fluir en las posturas sin forzarlas.",
+      body: ["Empezamos por lo que muchas veces se pasa por alto: **la alineación y la respiración**. Aprendes a sentir qué músculo activar y qué tensión soltar y, con el tiempo, desarrollas más conexión con el cuerpo. Desde ahí, permite **profundizar en la práctica con más autonomía**, y fluir en las posturas sin forzarlas.",
       ],
     },
     {
       title: "Progresión que se nota",
-      body: ["Las clases están organizadas por grupos de posturas que preparan el cuerpo de forma progresiva y segura, para que avances con confianza en cada movimiento. Con una práctica constante, te vamos presentando los distintos tipos de posturas: aprendes a entrar tanto en una flexión como en una extensión, tanto en posturas de pie como sobre la cabeza. Trabajamos el cuerpo entero. Y un día, casi sin darte cuenta, te encuentras a gusto en la postura que hace unos meses parecía imposible.",
-      ],
+      body: ["Las clases están organizadas por **grupos de posturas que preparan el cuerpo de forma progresiva y segura**. Con una práctica constante, trabajas todo el cuerpo. A lo largo de las semanas, vas descubriendo los distintos grupos de posturas y avanzas con confianza en cada movimiento. Y un día, casi sin darte cuenta, **te encuentras a gusto en la postura que hace unos meses parecía imposible**."],
     },
     {
       title: "Una práctica que se adapta a ti",
-      body: ["Nos interesa tu historia: quién eres, por qué practicas, qué necesitas en este momento de tu vida. Enseñamos, pero sobre todo observamos: tanto si estás empezando como si tienes una lesión o una práctica avanzada, te damos modificaciones para que las posturas se adapten a ti. Y cuando las palabras no llegan, un ajuste físico sí, siempre con propósito y cuidado. Seguimos tu progreso de verdad, semana a semana, y te acompañamos en el camino."],
+      body: ["**Nos interesa tu historia:** quién eres, por qué practicas y qué necesitas en este momento de tu vida. Tanto si estás empezando como si tienes una lesión o ya llevas años practicando, **te damos modificaciones y ajustes para que cada postura se adapte a ti**. Enseñamos, pero sobre todo observamos. Seguimos tu progreso semana a semana, y te acompañamos en el camino."],
     },
   ],
   classesTitle: "Clases",
-  classesIntro: "[PLACEHOLDER]",
+  classesIntro: "Cinco estilos, una misma base: alineación, respiración y progresión. Elige la clase que mejor encaje con tu momento y tu ritmo.",
   // Closes the class list and sends people to the booking widget on /horario/.
   classesCta: "Reserva tu primera clase hoy",
   classesCtaHref: "/horario/#reserva",
@@ -254,46 +254,42 @@ export const yogaCopy = {
   //
   // `id` is the fragment the accordion item answers to, so a style can be
   // linked to directly: /yoga/#yin-yoga. Changing one breaks any link already
-  // pointing at it.
+  // pointing at it, unless the old id is added to the alias map in yoga.astro.
   classes: [
     {
-      id: "hatha-vinyasa",
+      id: "hatha-vinyasa-1",
       image: yogaHathaVinyasa,
       imageAlt: "Clase de Hatha Vinyasa en Adarsha Yoga, Barcelona",
       title: "Hatha Vinyasa I",
-      body: "Una práctica dinámica y de mayor intensidad. Sincronizamos movimiento y respiración en secuencias fluidas que desafían la fuerza y la flexibilidad, para llevar tu práctica a otro nivel. Manteniendo la atención en la respiración, llevamos la mente a un estado de calma activa y profunda para fortalecer el sistema nervioso.",
+      body: "Combinamos secuencias dinámicas con posturas sostenidas para desarrollar fuerza física, conciencia postural y conexión con la respiración. Prestamos especial atención a la alineación, enseñando a tu cuerpo a adaptarse y responder a cada postura. Todos los niveles son bienvenidos.",
     },
     {
-      // Written in English because the class itself is taught in English, as
-      // is Hatha Fuerza below. The three Spanish classes stay in Spanish.
-      id: "dynamic-hatha",
+      id: "hatha-vinyasa-2",
       image: yogaHathaDinamico,
       imageAlt: "Clase de Hatha Vinyasa II en Adarsha Yoga, Barcelona",
       title: "Hatha Vinyasa II",
-      body: "We move across dynamic sequences and slow holds to develop physical strength, awareness of posture and connection to the breath. We pay special attention to alignment, teaching your body to adapt and respond to each pose, so you can carry what you learn off the mat. Taught in English, all levels welcome.",
+      body: "Una práctica dinámica y de mayor intensidad. Sincronizamos movimiento y respiración en secuencias fluidas que desafían la fuerza y la flexibilidad, para llevar tu práctica a otro nivel. Manteniendo la atención en la respiración, llevamos la mente a un estado de calma activa y profunda para fortalecer el sistema nervioso. Pensada para quienes ya tienen experiencia en Hatha Vinyasa I.",
     },
     {
       id: "yoga-integral",
       image: yogaIntegral,
       imageAlt: "Clase de Yoga Integral en Adarsha Yoga, Barcelona",
       title: "Yoga Integral",
-      body: "Una modalidad más suave para quienes buscan un ritmo pausado y consciente, ya sea que busques una clase para aprender las bases, o practicar durante el embarazo, o en la etapa de la madurez. Nos enfocamos en técnicas de respiración, posturas estables, aprender la alineación y relajación profunda para restaurar la vitalidad y la movilidad de todo el cuerpo.",
+      body: "Una clase suave, de ritmo pausado y consciente, sin transiciones rápidas ni posturas acrobáticas. Ideal para aprender las bases, practicar durante el embarazo o simplemente bajar el ritmo. Trabajamos ejercicios de respiración (pranayama), posturas fundamentales y los principios de la alineación. Siempre terminamos con una meditación prolongada para completar una práctica integral: cuerpo, respiración y mente.",
     },
     {
       id: "yin-yoga",
       image: yogaYinSomatico,
       imageAlt: "Clase de Yin Yoga en Adarsha Yoga, Barcelona",
       title: "Yin Yoga Somático (presencial/online)",
-      body: "Diseñada para soltar el ritmo diario, restaurar el sistema nervioso y reencontrar el equilibrio interior. Combinamos técnicas de respiración suave con movimiento somático y posturas restaurativas para liberar tensiones y acceder a un estado meditativo.",
+      body: "Encuentra un momento para parar, calmar el sistema nervioso y restaurar tu equilibrio interior. Combinamos técnicas de respiración con movimiento somático y posturas restaurativas para liberar tensiones y acceder a un estado meditativo.",
     },
     {
-      // Taught in English with Spanish support, which the closing line says in
-      // both languages, the way the class is announced.
       id: "hatha-fuerza",
       image: yogaHathaFuerza,
       imageAlt: "Clase de Hatha Fuerza en Adarsha Yoga, Barcelona",
       title: "Hatha Fuerza: Strength & Mobility",
-      body: "A class designed to strengthen your yoga practice. We bring a special focus to the core and the mobility and articulation of the shoulders and spine. Develop strength that carries over beyond the mat and into everyday life. Taught in English, con apoyo en español."
+      body: "¿Alguna vez te ha faltado fuerza para sostener una postura? ¿O la movilidad para entrar en una postura avanzada? Esta clase está pensada para fortalecer al practicante de yoga. Trabajamos con ejercicios repetidos y aislamos el movimiento de articulaciones concretas para ganar fuerza y ampliar tu potencial de movimiento."
     },
   ],
   membershipTitle: "Qué incluye tu mensualidad",
@@ -378,7 +374,7 @@ export const footerCopy = {
   // site, so bump them by hand when the listing moves.
   googleReviews: {
     rating: "5,0",
-    count: 55,
+    count: "55+",
     prefix: "en Google",
     suffix: "reseñas",
   },

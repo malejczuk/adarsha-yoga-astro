@@ -19,7 +19,11 @@ import { externalLinks, yogaCopy, images } from "../content/site";
         {yogaCopy.pillars.map((pillar) => (
           <article class="method-pillar">
             <h2>{pillar.title}</h2>
-            {pillar.body.map((para) => <p>{para}</p>)}
+            {/* **text** in the copy is bold: split leaves the bold runs at the odd
+                indexes, and they are rendered as text, never as HTML. */}
+            {pillar.body.map((para) => (
+              <p>{para.split(/\*\*(.+?)\*\*/).map((part, i) => (i % 2 ? <strong>{part}</strong> : part))}</p>
+            ))}
           </article>
         ))}
       </div>
@@ -112,8 +116,14 @@ import { externalLinks, yogaCopy, images } from "../content/site";
        since the five styles link to each other within the page. -->
   <script is:inline>
     (() => {
+      // Ids the two Hatha Vinyasa styles had before they were renumbered, so
+      // links already shared still land on the right style.
+      const aliases = { "#hatha-vinyasa": "#hatha-vinyasa-1", "#dynamic-hatha": "#hatha-vinyasa-2" };
       const open = () => {
         if (!location.hash) return;
+        if (aliases[location.hash]) {
+          history.replaceState(null, "", aliases[location.hash]);
+        }
         let item = null;
         try { item = document.querySelector(location.hash); } catch {}
         if (item instanceof HTMLDetailsElement) {

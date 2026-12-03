@@ -391,6 +391,7 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 .method-pillar + .method-pillar { margin-top: 48px; }
 .method-pillar h2 { font: 400 32px/1.2 var(--display); color: var(--brown); letter-spacing: -.005em; text-wrap: balance; }
 .method-pillar p { margin-top: 14px; }
+.method-pillar p strong { font-weight: 700; }
 .method-pillar h2 + p { margin-top: 18px; }
 .membership-section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; background: #f8f8f8; }
 /* The hands and feet sit low in the frame, so the crop holds below centre. */
