@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { oficinaCopy, images } from "../content/site";
+import { contact, oficinaCopy, images } from "../content/site";
 ---
 
 <BaseLayout title={oficinaCopy.pageTitle} description={oficinaCopy.description}>
@@ -9,7 +9,7 @@ import { oficinaCopy, images } from "../content/site";
     <div class="office-copy">
       <h1>{oficinaCopy.heading}</h1>
       {oficinaCopy.body.map((item) => <p>{item}</p>)}
-      <a class="btn-outline" href={oficinaCopy.ctaHref}>{oficinaCopy.cta}</a>
+      <p>{oficinaCopy.closingBefore} <a href={`mailto:${contact.email}`}>{contact.email}</a> {oficinaCopy.closingAfter}</p>
     </div>
   </section>
 </BaseLayout>

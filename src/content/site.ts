@@ -316,9 +316,9 @@ export const yogaCopy = {
     {
       title: "Sesiones Particulares",
       items: [
-        "Sesión suelta: 60\u00a0€",
-        "Bono 4 sesiones: 180\u00a0€",
-        "Bono 10 sesiones: 400\u00a0€",
+        "Sesión individual: 60\u00a0€",
+        "Programa 4 sesiones: 180\u00a0€",
+        "Programa 10 sesiones: 400\u00a0€",
       ],
     },
   ],
@@ -367,8 +367,9 @@ export const oficinaCopy = {
     "Al liberar las tensiones del sedentarismo y regular el sistema nervioso, el equipo recupera la movilidad física y la claridad mental necesarias para afrontar cada reto.",
     "Cuidar la salud integral de los trabajadores cultiva una cultura de presencia y vitalidad.",
   ],
-  cta: "Solicita más información",
-  ctaHref: "/contacto/#contacto",
+  // The studio email from `contact` sits between these two, as a mailto link.
+  closingBefore: "¿Te interesa para tu equipo? Escríbenos a",
+  closingAfter: "y te contamos cómo podemos llevar el yoga a tu oficina.",
   imageAlt: "Yoga en la oficina para empresas",
 };
 
@@ -446,19 +447,21 @@ export const colaboradoresCopy = {
   schedule: "Sesiones grupales: Miércoles 10:00 - 11:15 / Martes y Jueves 17:45 - 19:00",
   booking: { prefix: "Reservas:", email: "jarosraquel@gmail.com" },
   pricesHeading: "Sesiones de Movimiento y Conciencia Pélvica",
+  // Cheapest first. An asterisk points at pricesNote below the list.
   prices: [
     "Sesión suelta grupal: 35\u00a0€",
     "Sesión individual: 60\u00a0€",
-    "Cuota trimestral de 2 sesiones al mes: 150\u00a0€",
-    "Cuota trimestral de 4 sesiones al mes: 300\u00a0€",
+    "Acompañamiento quincenal: 8 sesiones, 240\u00a0€ (30\u00a0€/sesión)*",
+    "Acompañamiento semanal: 15 sesiones, 375\u00a0€ (25\u00a0€/sesión)*",
   ],
+  pricesNote: "* Opción de pago en 2 cuotas.",
   personalizedHeading: "Acompañamiento personalizado",
   personalizedLead: "La constancia es la clave para liberar bloqueos, ganar movilidad y sentir cambios reales.",
   personalizedIntro: "Si buscas un espacio más íntimo o trabajar de forma específica en tus necesidades, también ofrecemos:",
   personalizedOptions: [
-    { title: "Sesiones Individuales", body: "Un espacio privado para profundizar en tu proceso y a tu ritmo." },
-    { title: "Sesiones Dúo", body: "Un encuentro para soltar tensiones y reconectar en compañía (amiga, pareja o familiar)." },
-    { title: "Experiencias para Grupos", body: "Talleres diseñados para sentir la pelvis y despertar la energía vital de forma colectiva." },
+    { title: "Sesiones individuales", body: "Un espacio privado para profundizar en tu proceso y a tu ritmo." },
+    { title: "Sesiones dúo", body: "Un encuentro para soltar tensiones y reconectar en compañía (amiga, pareja o familiar)." },
+    { title: "Experiencias para grupos", body: "Talleres diseñados para sentir la pelvis y despertar la energía vital de forma colectiva." },
   ],
 };
 

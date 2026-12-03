@@ -22,7 +22,8 @@ import { colaboradoresCopy, images } from "../content/site";
     <p>{colaboradoresCopy.schedule}</p>
     <p>{colaboradoresCopy.booking.prefix} <a href={`mailto:${colaboradoresCopy.booking.email}`}>{colaboradoresCopy.booking.email}</a></p>
     <h3>{colaboradoresCopy.pricesHeading}</h3>
-    {colaboradoresCopy.prices.map((item) => <p>- {item}</p>)}
+    <ul class="collab-price-list">{colaboradoresCopy.prices.map((item) => <li>{item}</li>)}</ul>
+    <p class="collab-price-note">{colaboradoresCopy.pricesNote}</p>
   </section>
   <section class="collab-personal">
     <img src={images.colaboradoresPersonal.src} alt="Acompañamiento personalizado" />
