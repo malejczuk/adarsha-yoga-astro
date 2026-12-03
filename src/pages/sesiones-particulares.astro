@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { individualesCopy, images } from "../content/site";
+import { contact, individualesCopy, images } from "../content/site";
 ---
 
 <BaseLayout title={individualesCopy.pageTitle} description={individualesCopy.description}>
@@ -9,7 +9,7 @@ import { individualesCopy, images } from "../content/site";
       <h1>{individualesCopy.heading}</h1>
       <p>{individualesCopy.intro}</p>
       <ul class="individual-list">{individualesCopy.options.map((item) => <li><strong>{item.title}:</strong> {item.body}</li>)}</ul>
-      <p>{individualesCopy.closing}</p>
+      <p>{individualesCopy.closingBefore} <a href={`mailto:${contact.email}`}>{contact.email}</a> {individualesCopy.closingAfter}</p>
     </div>
     <img src={images.individualSession.src} alt={individualesCopy.imageAlt} />
   </section>

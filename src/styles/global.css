@@ -341,7 +341,8 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 /* The question sits above the class list, whose own top padding is the gap
    below it. The booking button closes the list, across both columns. */
 .yoga-question-band { padding: 86px 20px 0; text-align: center; }
-.yoga-question { max-width: 540px; margin: 0 auto; font: 400 29px/1.45 var(--display); color: var(--brown); }
+/* Same size as the page's "¿Qué nos hace diferentes?" title. */
+.yoga-question { max-width: 760px; margin: 0 auto; font: 400 var(--page-title)/1.2 var(--display); color: var(--brown); text-wrap: balance; }
 .yoga-rhythm-cta { grid-column: 1 / -1; margin-top: 10px; text-align: center; }
 .yoga-rhythm-cta .btn-outline { min-height: 46px; padding-inline: 22px; font-size: 15px; }
 .yoga-photo-stack { display: grid; align-content: start; gap: 18px; }
@@ -575,7 +576,6 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
   .page-title-band { padding: 60px 24px 52px; }
   .momo-schedule { padding: 48px 0 40px; }
   .yoga-question-band { padding-top: 64px; }
-  .yoga-question { font-size: 24px; }
   .yoga-rhythm { grid-template-columns: 1fr; gap: 36px; padding: 64px 0; }
   .yoga-rhythm-copy h2 { font-size: 34px; }
   .yoga-photo-stack { display: none; }

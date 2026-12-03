@@ -172,6 +172,8 @@ export const homeCopy = {
   ],
   scheduleCta: "HORARIO",
   scheduleHref: "/horario/#horario",
+  pricesCta: "PRECIOS",
+  pricesHref: "/yoga/#precios",
   practiceHeading: "¿Cómo te gustaría practicar?",
   practiceOptions: [
     { title: "Clases grupales", body: "Hatha Vinyasa, Yin somático, Yoga Integral, Fuerza y Movilidad y más.", cta: "Ver clases", href: "/yoga/#clases", image: homeGroup, alt: "Clases grupales de yoga en Adarsha Yoga, Barcelona" },
@@ -342,12 +344,14 @@ export const individualesCopy = {
   description:
     "Sesiones particulares de yoga en Barcelona: una sesión puntual o un programa de práctica personal, adaptados a tu cuerpo, tus ritmos y tus objetivos.",
   heading: "Sesiones particulares adaptadas a tu cuerpo",
-  intro: "Si buscas un acompañamiento exclusivo para integrar el yoga en tu vida según tus propios ritmos y objetivos, hemos diseñado dos formas de trabajar juntos.",
+  intro: "¿Buscas un acompañamiento personalizado para integrar el yoga en tu vida? Ofrecemos sesiones individuales con enfoque terapéutico, para que el yoga se adapte a ti: a tus necesidades, tu condición física y tu momento vital.",
   options: [
-    { title: "Sesión Individual Estratégica", body: "Ideal para resolver dudas puntuales, si hay algun grupo de posturas que necesitas aprender de forma más profunda o diseñar una secuencia personalizada que puedas practicar de forma autónoma en casa." },
-    { title: "Programa de Práctica Personal", body: "Un proceso de acompañamiento profundo con sesiones semanales o quincenales. Trabajaremos de forma constante en tus metas para que experimentes los beneficios del yoga de manera integral y consciente." },
+    { title: "Sesión individual", body: "Ideal para resolver dudas puntuales, aprender de forma más profunda algún grupo de posturas o diseñar una secuencia personalizada para practicar de forma autónoma en casa." },
+    { title: "Programa de práctica personal", body: "Un proceso de acompañamiento profundo con sesiones semanales o quincenales. Trabajamos de forma constante en tus metas para que experimentes los beneficios del yoga de manera integral y consciente." },
   ],
-  closing: "¿Quieres empezar el programa? Empecemos con una sesión para conocernos, escuchar tus necesidades y trazar el camino de tu práctica.",
+  // The studio email from `contact` sits between these two, as a mailto link.
+  closingBefore: "¿Te apetece empezar? Escríbenos a",
+  closingAfter: "y concertamos una llamada o tu primera sesión para conocernos y trazar juntos el camino de tu práctica.",
   imageAlt: "Sesión particular de yoga en Adarsha Yoga, Barcelona",
 };
 
