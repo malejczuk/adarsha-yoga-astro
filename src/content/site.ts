@@ -3,19 +3,19 @@ import studioWide from "../../assets/57-DSC01123.jpg";
 import studioTall from "../../assets/estudio.jpg";
 import studioShelf from "../../assets/48-DSC01109.jpg";
 import studioDetail from "../../assets/54-DSC01118.jpg";
-import groupClass from "../../edited/DE_02386.jpg";
+import groupClass from "../../assets/DE_02386.jpg";
 import individualSession from "../../assets/SWEARxEspai Adarsha-37.jpg";
 // The photo beside "¿Qué esperar de la práctica en Adarsha?" on /yoga/.
-import yogaPractice from "../../edited/DE_02052_edit.jpg";
+import yogaPractice from "../../assets/DE_02052_edit.jpg";
 // Beside "Qué incluye tu mensualidad" on /yoga/.
-import yogaMembership from "../../edited/DE_01780.jpg";
+import yogaMembership from "../../assets/DE_01780.jpg";
 // The photo on /contacto/.
-import contactPhoto from "../../edited/DE_01749.jpg";
+import contactPhoto from "../../assets/DE_01749.jpg";
 // The band under the schedule on /horario/.
-import horarioPhoto from "../../edited/DE_02162.jpg";
-// import homeHero from "../../edited/DE_02052_edit.jpg";
-import homeHero from "../../edited/DE_01998.jpg";
-// import homeHero from "../../edited/DE_02194.jpg";
+import horarioPhoto from "../../assets/DE_02162.jpg";
+// import homeHero from "../../assets/DE_02052_edit.jpg";
+import homeHero from "../../assets/DE_01998.jpg";
+// import homeHero from "../../assets/DE_02194.jpg";
 // The three home cards: a raised hand, feet and joined hands, from the new
 // shoot, for group classes, private sessions and office yoga in that order.
 import homeGroup from "../../assets/home-card-mano.jpg";
@@ -23,18 +23,18 @@ import homeIndividual from "../../assets/home-card-pies.jpg";
 import homeEcosystem from "../../assets/SWEARxEspai Adarsha-39.jpg";
 import homeOficina from "../../assets/home-card-manos.jpg";
 import yogaOffice2 from "../../assets/yoga-eventos.jpg";
-import yogaHathaVinyasa from "../../edited/DE_01641.jpg";
-import yogaHathaDinamico from "../../edited/DE_02097.jpg";
+import yogaHathaVinyasa from "../../assets/DE_01641.jpg";
+import yogaHathaDinamico from "../../assets/DE_02097.jpg";
 import yogaIntegral from "../../assets/SWEARxEspai Adarsha-50.jpg";
-import yogaYinSomatico from "../../edited/DE_02427.jpg";
-import yogaHathaFuerza from "../../edited/DE_01654.jpg";
+import yogaYinSomatico from "../../assets/DE_02427.jpg";
+import yogaHathaFuerza from "../../assets/DE_01654.jpg";
 import equipoLaia from "../../assets/equipo-laia.avif";
 import equipoLaia1 from "../../assets/equipo-laia-1.avif";
 import equipoLaia2 from "../../assets/equipo-laia-2.avif";
 import equipoLaia3 from "../../assets/equipo-laia-3.avif";
-import kristoffBio1 from "../../edited/DE_01959.jpg";
-import kristoffBio2 from "../../edited/DE_02469.jpg";
-import kristoffTeam from "../../edited/DE_02071.jpg";
+import kristoffBio1 from "../../assets/DE_01959.jpg";
+import kristoffBio2 from "../../assets/DE_02469.jpg";
+import kristoffTeam from "../../assets/DE_02071.jpg";
 import equipoRaquel from "../../assets/equipo-raquel.avif";
 import colaboradoresMain from "../../assets/colaboradores-main.jpg";
 import colaboradoresPersonal from "../../assets/colaboradores-personal.jpg";
