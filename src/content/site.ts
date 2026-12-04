@@ -50,7 +50,7 @@ export const siteMeta = {
   // Gràcia–Eixample border. Both names describe where it is, and people
   // nearby use both, so naming one would give up half of them. Leave both in.
   defaultTitle: "Estudio de yoga en Gràcia · Eixample | Adarsha Yoga",
-  description: "Adarsha Yoga es un estudio de yoga de barrio en Barcelona, junto al metro Verdaguer. Clases grupales, sesiones particulares, yoga para eventos y sala para talleres y formaciones.",
+  description: "Estudio de Hatha Vinyasa junto al metro Verdaguer. Clases grupales, sesiones terapéuticas, talleres, eventos y sala para formaciones. Reserva tu primera clase.",
   navigationLabel: "Navegación principal",
   homeLabel: "Adarsha Yoga inicio",
   copyright: "© Adarsha Yoga 2026",
@@ -193,7 +193,7 @@ export const homeCopy = {
 
 export const horarioCopy = {
   heading: "Horario",
-  pageTitle: "Horario y reservas de clases de yoga | Adarsha Yoga",
+  pageTitle: "Horario de yoga en Gràcia · Eixample | Adarsha Yoga",
   description:
     "Consulta el horario semanal de clases de yoga en Adarsha Yoga y reserva tu plaza online. Junto al metro Verdaguer, en Barcelona.",
 };
@@ -213,9 +213,9 @@ export const eventosCopy = {
 };
 
 export const yogaCopy = {
-  pageTitle: "Clases de Hatha Vinyasa, Yin y Yoga Integral en Barcelona | Adarsha Yoga",
+  pageTitle: "Clases de yoga en Gràcia · Eixample | Adarsha Yoga",
   description:
-    "Clases de Hatha Vinyasa, Yin Yoga y Yoga Integral en Barcelona, junto al metro Verdaguer. Yoga como práctica: ajustes físicos, clases que se adaptan a ti y progresión.",
+    "Hatha Vinyasa, Hatha Fuerza, Yin Somático y Yoga Integral junto al metro Verdaguer. Ajustes y acompañamiento personalizados. Reserva tu primera clase.",
       introTitle: "¿Qué nos hace diferentes?",
   introQuestion: "¿Estás buscando un estudio donde sentirte como en casa?",
   // Copy still to come is left in [brackets], as the refresh brief has it, and
@@ -342,7 +342,7 @@ export const yogaCopy = {
 export const individualesCopy = {
   pageTitle: "Sesiones particulares de yoga en Barcelona | Adarsha Yoga",
   description:
-    "Sesiones particulares de yoga en Barcelona: una sesión puntual o un programa de práctica personal, adaptados a tu cuerpo, tus ritmos y tus objetivos.",
+    "Sesiones particulares de yoga en Barcelona: una sesión puntual o un programa personal, adaptados a tu cuerpo y tus objetivos. Escríbenos y reserva tu sesión.",
   heading: "Sesiones particulares adaptadas a tu cuerpo",
   intro: "¿Buscas un acompañamiento personalizado para integrar el yoga en tu vida? Ofrecemos sesiones individuales con enfoque terapéutico, para que el yoga se adapte a ti: a tus necesidades, tu condición física y tu momento vital.",
   options: [
@@ -360,7 +360,7 @@ export const individualesCopy = {
 export const oficinaCopy = {
   pageTitle: "Yoga para eventos y empresas en Barcelona | Adarsha Yoga",
   description:
-    "Sesiones de yoga, meditación y respiración consciente a medida para empresas, celebraciones y retiros en Barcelona.",
+    "Yoga, meditación y respiración consciente para empresas, celebraciones y retiros en Barcelona. Pide tu propuesta a medida.",
   heading: "Yoga para tu evento",
   intro: "Llevamos el yoga, la meditación y la respiración consciente allí donde os reunáis.",
   // A bulleted list, styled like the options on /sesiones-particulares/.
@@ -402,23 +402,24 @@ export const footerCopy = {
 };
 
 // /espacio/: the room, for people who want to book it for their own
-// workshops, trainings or therapies. The studio cannot use the word
-// "alquiler", so the page is written around what people search for instead
-// (sala para talleres, formaciones, terapias, por horas). Prices are given
+// workshops, trainings or therapies. The visible page avoids the word
+// "alquiler" and is written around what people search for instead (sala
+// para talleres, formaciones, terapias, por horas); only the Google
+// description uses "alquiler de sala", by the studio's choice. Prices are given
 // by email only. Details come from the "uso del espacio" document in Drive.
 export const espacioCopy = {
-  pageTitle: "Sala para talleres, formaciones y terapias en Eixample | Adarsha Yoga",
+  pageTitle: "Sala para talleres y formaciones en Gràcia · Eixample | Adarsha Yoga",
   description:
-    "Sala luminosa de 50\u00a0m\u00b2 junto al metro Verdaguer (L4/L5). Hasta 15 personas en clases o 20 sentadas. Por horas, jornadas o fines de semana, con material incluido.",
+    "Alquiler de sala luminosa de 50\u00a0m\u00b2 junto al metro Verdaguer para talleres, formaciones y terapias. Por horas o jornadas. Consulta disponibilidad.",
   heading: "Una sala para tus talleres, formaciones y terapias",
   intro: "¿Buscas un lugar donde desarrollar tus proyectos?",
   body: [
-    "Adarsha Yoga es un estudio de 50\u00a0m\u00b2 con luz natural y totalmente equipado, junto al metro Verdaguer (L4/L5/T4). Abrimos nuestras puertas a profesionales holísticos, formadores de crecimiento personal y terapeutas del movimiento.",
+    "Adarsha Yoga es un estudio de 50\u00a0m\u00b2 con luz natural y totalmente equipado, junto al metro Verdaguer (L4/L5/T4). Abrimos nuestras puertas a profesionales holísticos, formadores de crecimiento personal, terapeutas del movimiento y facilitadores de constelaciones familiares.",
   ],
   includedHeading: "Qué incluye la sala",
   included: [
     "50\u00a0m\u00b2 con luz natural, ventanas al exterior y buena ventilación",
-    "Hasta 15 personas en clases de movimiento, o 20 en formato sentado (meditación, constelaciones)",
+    "Hasta 15 personas en clases de movimiento, o 20 en formato sentado (meditación, constelaciones familiares)",
     "15 mantas, 15 bloques, 15 cinturones, 10 esterillas, 8 bolsters y altavoz bluetooth",
     "Vestidor con banco y perchas, baño, calefacción y ventilador de techo",
   ],
@@ -428,16 +429,15 @@ export const espacioCopy = {
     "Medias jornadas o días completos en fin de semana",
     "Fines de semana completos y formaciones intensivas de viernes a domingo",
     "Clases regulares semanales entre semana",
-    "Condiciones especiales para formaciones o ciclos de 6 meses o más",
   ],
   // Shown on the page and given to Google as FAQ markup by espacio.astro.
   faqHeading: "Preguntas frecuentes",
   faq: [
     { q: "¿Cuántas personas caben?", a: "Hasta 15 personas en clases de movimiento y hasta 20 en formato sentado." },
-    { q: "¿Se puede reservar por horas?", a: "Sí, desde eventos de 2 horas, además de medias jornadas, días completos y fines de semana." },
+    { q: "¿Se puede reservar por horas?", a: "Sí, desde eventos de 2 horas, además de medias jornadas, días completos y fines de semana completos." },
     { q: "¿Qué material está incluido?", a: "Mantas, bloques, cinturones, esterillas, bolsters y un altavoz bluetooth." },
-    { q: "¿Puedo ver la sala antes?", a: "Sí, en los horarios de visita que verás abajo, o escribiéndonos para acordar otro momento." },
-    { q: "¿Cómo se reserva?", a: "Consúltanos la disponibilidad por email; un depósito del 50% confirma la reserva." },
+    { q: "¿Puedo ver la sala antes?", a: "¡Claro que sí! Verás los horarios de visita abajo. Escríbenos antes para confirmar tu visita, ¡te esperamos!" },
+    { q: "¿Cómo se reserva?", a: "Consúltanos la disponibilidad y los precios por mail. Se requiere un depósito del 50% para confirmar la reserva." },
   ],
   emailPrefix: "Escríbenos en",
   emailSuffix: "para consultar disponibilidad y precios.",
@@ -464,7 +464,7 @@ export const colaboradoresCopy = {
   // searches for "colaboradores".
   pageTitle: "Suelo pélvico y movimiento consciente en Barcelona | Adarsha Yoga",
   description:
-    "Movimiento y Conciencia Pélvica con Raquel Jaroslavsky en Adarsha Yoga: sesiones para relajar, flexibilizar y tonificar el suelo pélvico en Barcelona.",
+    "Movimiento y Conciencia Pélvica con Raquel Jaroslavsky: sesiones para relajar, flexibilizar y tonificar el suelo pélvico. Reserva tu sesión con Raquel.",
   title: "Nuestros colaboradores",
   subtitle: "Conoce otras actividades que tienen lugar en Adarsha Yoga",
   activity: "Movimiento & Conciencia Pélvica",
@@ -502,7 +502,7 @@ export const colaboradoresCopy = {
 export const equipoCopy = {
   pageTitle: "Profesores de yoga en Barcelona | Adarsha Yoga",
   description:
-    "Conoce al equipo de Adarsha Yoga: Laia Espejo, Kristoff Malejczuk y Raquel Jaroslavsky. Profesores cercanos que acompañan tu práctica a tu propio ritmo.",
+    "Conoce al equipo de Adarsha Yoga: Laia Espejo Dotti, Kristoff Malejczuk y Raquel Jaroslavsky. Profesores cercanos que acompañan tu práctica a tu propio ritmo.",
   name: "Adarsha",
   sanskrit: "Ādarśa (आदर्श)",
   meaning: ['"Adarsha" significa "espejo" en sánscrito.', "Adarsha Yoga: un estudio para observarse y transformarse desde adentro hacia fuera."],
@@ -521,7 +521,7 @@ export const bioCopy = {
   laia: {
     pageTitle: "Sobre Laia | Adarsha Yoga",
     description:
-      "Laia Espejo Dotti, fundadora de Adarsha Yoga y profesora de Hatha Vinyasa. Su camino en el yoga, sus formaciones y su manera de acompañar la práctica.",
+      "Laia Espejo Dotti, fundadora de Adarsha Yoga y profesora de Hatha Vinyasa. Su camino en el yoga, su formación y su manera de acompañar la práctica.",
     heading: "Sobre Laia.",
     sections: [
       {

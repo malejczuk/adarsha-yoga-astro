@@ -47,14 +47,16 @@ const schema = {
         <h2>{espacioCopy.formatsHeading}</h2>
         <ul>{espacioCopy.formats.map((item) => <li>{item}</li>)}</ul>
         <h2>{espacioCopy.faqHeading}</h2>
-        <dl class="space-faq">
+        {/* Each question opens on its own. The answers stay in the HTML when
+            closed, so Google still reads them alongside the FAQ markup. */}
+        <div class="space-faq">
           {espacioCopy.faq.map((item) => (
-            <>
-              <dt>{item.q}</dt>
-              <dd>{item.a}</dd>
-            </>
+            <details>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
           ))}
-        </dl>
+        </div>
         <p class="email">{espacioCopy.emailPrefix} <a href={`mailto:${contact.email}?subject=${encodeURIComponent(espacioCopy.emailSubject)}`}>{contact.email}</a> {espacioCopy.emailSuffix}</p>
       </div>
       <div class="space-pair">

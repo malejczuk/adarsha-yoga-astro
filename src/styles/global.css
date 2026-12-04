@@ -219,6 +219,8 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
    replaces the div's contents, so it disappears of its own accord. */
 .momo-fallback { padding: 24px 0; color: var(--taupe); }
 .momo-fallback a { color: var(--brown); }
+/* Brown behind the photo so sub-pixel rounding never shows a white line above the footer. */
+.horario-photo { background: var(--brown); }
 .horario-photo img { height: 560px; object-fit: cover; object-position: 50% 45%; }
 
 /* /horario/ only (.momo-schedule--compact): the schedule on the pale grey of
@@ -406,8 +408,9 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 .membership-list { list-style: none; padding: 0; margin: 40px 0 0; }
 .membership-list li + li { margin-top: 22px; }
 .membership-list strong, .individual-list strong, .collab-options strong { color: var(--brown); font-weight: 700; }
-.individual-section { display: grid; grid-template-columns: 1fr 1fr; }
-.individual-section img { height: 710px; object-fit: cover; object-position: center 20%; }
+/* The photo fills its whole column, down to the footer, however tall the text runs. */
+.individual-section { display: grid; grid-template-columns: 1fr 1fr; min-height: 710px; }
+.individual-section img { height: 0; min-height: 100%; object-fit: cover; object-position: center 20%; }
 .individual-copy { padding: 88px 80px; }
 /* The heading is the h1 of /sesiones-particulares/ and keeps the size this
    block had as a section of /yoga/. */
@@ -452,7 +455,7 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 .team-card h3 { margin-top: 14px; font: 400 23px/1.3 var(--display); color: #000; }
 .team-card p { margin-top: 5px; }
 .team-card a { color: #000; }
-.team-invite { max-width: 660px; margin: 90px auto 0; text-align: center; }
+.team-invite { max-width: 660px; margin: 90px auto 0; text-align: center; font-size: 18px; }
 
 /* Espacio */
 /* The question opens the page above the photo, as its title. It runs much
@@ -461,7 +464,7 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 .space-title { padding: 56px 20px 44px; text-align: center; }
 .space-title h1 { max-width: 760px; margin: 0 auto; font: 400 34px/1.25 var(--display); color: var(--brown); text-wrap: balance; }
 .space-hero { height: 611px; object-fit: cover; }
-.space-main { padding: 48px 0 80px; text-align: center; color: #000; }
+.space-main { padding: 48px 0 80px; color: #000; }
 .space-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; margin-top: 64px; }
 .space-pair img { height: 528px; object-fit: cover; }
 /* The studio-rental copy is body text, so it is set in Avenir like the rest of
@@ -473,15 +476,21 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
    page's one block of copy. */
 .space-copy { max-width: 780px; margin: 0 auto; font: 300 18px/1.7 var(--body); }
 .space-copy p + p { margin-top: 22px; }
-.space-copy ul { margin-top: 28px; list-style: disc inside; padding: 0; display: grid; gap: 10px; }
+/* Left-aligned with the bullets hanging outside the text, so the lists
+   read as lists. */
+.space-copy ul { margin-top: 28px; list-style: disc outside; padding-left: 1.2em; display: grid; gap: 10px; }
 .space-copy .email { margin-top: 28px; }
 /* Section headings in the room copy, and the FAQ as question / answer pairs. */
 .space-intro { margin-top: 14px; font: 400 20px/1.4 var(--display); color: var(--brown); }
 .space-copy h2 { margin-top: 44px; font: 400 26px/1.3 var(--display); color: var(--brown); }
 .space-copy h2 + ul { margin-top: 16px; }
-.space-faq { margin-top: 16px; }
-.space-faq dt { margin-top: 18px; font-weight: 500; }
-.space-faq dd { margin: 4px 0 0; }
+.space-faq { margin-top: 16px; border-top: 1px solid rgba(var(--brown-rgb), .25); }
+.space-faq details { border-bottom: 1px solid rgba(var(--brown-rgb), .25); }
+.space-faq summary { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; cursor: pointer; list-style: none; font-weight: 700; }
+.space-faq summary::-webkit-details-marker { display: none; }
+.space-faq summary::after { content: "+"; flex: none; font-weight: 400; font-size: 22px; line-height: 1; }
+.space-faq details[open] summary::after { content: "\2212"; }
+.space-faq details > p { margin: 0; padding: 0 0 16px; }
 .space-wide { height: 300px; margin-top: 92px; object-fit: cover; }
 .space-details { background: #f6f3f0; padding: 75px 0; }
 .space-details-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
@@ -505,6 +514,7 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 /* The page closes on the map, then the photo of the two of them, then the
    signoff under it. */
 .contact-portrait { width: min(100%, 680px); height: auto; margin: 56px auto 0; aspect-ratio: 3000 / 1750; object-fit: cover; object-position: 50% 100%; }
+.contact-signoff + .map-frame { margin-top: 56px; }
 .map-frame { display: block; width: 100%; height: 300px; border: 0; background: #e5e3df; }
 
 /* Colaboradores */
@@ -523,7 +533,10 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 .collab-price-list { display: inline-block; margin-top: 8px; padding-left: 1.2em; text-align: left; list-style: disc; font-size: 18px; line-height: 1.7; }
 .collab-prices p.collab-price-note { margin-top: 8px; font-size: 15px; }
 .collab-personal { display: grid; grid-template-columns: 1fr 1fr; }
-.collab-personal img { height: 560px; object-fit: cover; }
+/* The photo matches the height of the text beside it. height: 0 stops the
+   photo's own proportions from setting the row's height, and min-height:
+   100% then fills the row the text has set. */
+.collab-personal img { height: 0; min-height: 100%; object-fit: cover; }
 .collab-personal .editorial-copy { padding-top: 80px; }
 .collab-personal .editorial-copy > p strong { color: var(--ink); font-weight: 700; }
 .collab-options { margin: 28px 0 0; padding: 0; list-style: none; }
@@ -609,7 +622,8 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
   .method-pillar + .method-pillar { margin-top: 38px; }
   .method-pillar h2 { font-size: 28px; }
   .page-teaser { padding: 60px 28px; }
-  .individual-section img { height: 480px; }
+  .individual-section { min-height: 0; }
+  .individual-section img { order: -1; height: 480px; min-height: 0; }
   .individual-copy, .office-copy { padding: 60px 28px; }
   .individual-copy h1 { font-size: 34px; }
   .office-image { height: 480px; }
