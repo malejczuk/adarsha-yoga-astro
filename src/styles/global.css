@@ -590,7 +590,8 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
   /* On a phone each photo is centred behind its text (the wide-screen
      offsets above would push it up). */
   .practice-card { min-height: 360px; }
-  .practice-card img, .practice-card:first-child img, .practice-card:nth-child(2) img, .practice-card:nth-child(3) img { top: 0; height: 100%; }
+  .practice-card img, .practice-card:first-child img, .practice-card:nth-child(3) img { top: 0; height: 100%; }
+  /* The feet keep the wide-screen lift, so the toes rise past the title here too. */
   /* On a phone the text comes first and the photo follows it. */
   .also-band img { order: 1; height: 460px; }
   .also-copy { padding: 60px 28px 70px; }

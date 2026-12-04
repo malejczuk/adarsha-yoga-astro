@@ -176,7 +176,7 @@ export const homeCopy = {
   pricesHref: "/yoga/#precios",
   practiceHeading: "¿Cómo te gustaría practicar?",
   practiceOptions: [
-    { title: "Clases grupales", body: "Hatha Vinyasa, Yin somático, Yoga Integral, Fuerza y Movilidad y más.", cta: "Ver clases", href: "/yoga/#clases", image: homeGroup, alt: "Clases grupales de yoga en Adarsha Yoga, Barcelona" },
+    { title: "Clases grupales", body: "Hatha Vinyasa, Yin Yoga Somático, Yoga Integral, Fuerza y Movilidad y más.", cta: "Ver clases", href: "/yoga/#clases", image: homeGroup, alt: "Clases grupales de yoga en Adarsha Yoga, Barcelona" },
     { title: "Sesiones particulares", body: "Una sesión puntual o un acompañamiento continuo, a tu medida.", cta: "Saber más", href: "/sesiones-particulares/", image: homeIndividual, alt: "Sesión particular de yoga en Adarsha Yoga, Barcelona" },
     { title: "Yoga para tu evento", body: "Una sesión de yoga a medida para tu empresa, celebración o retiro.", cta: "Saber más", href: "/yoga-para-eventos/", image: homeOficina, alt: "Yoga en la oficina con Adarsha Yoga" },
   ],
@@ -224,7 +224,7 @@ export const yogaCopy = {
   pillars: [
     {
       title: "Primero, la base",
-      body: ["Empezamos por lo que muchas veces se pasa por alto: **la alineación y la respiración**. Aprendes a sentir qué músculo activar y qué tensión soltar y, con el tiempo, desarrollas más conexión con el cuerpo. Desde ahí, permite **profundizar en la práctica con más autonomía**, y fluir en las posturas sin forzarlas.",
+      body: ["Empezamos por lo que muchas veces se pasa por alto: **la alineación y la respiración**. Aprendes a sentir qué músculo activar y qué tensión soltar y, con el tiempo, desarrollas más conexión con el cuerpo. Desde ahí, puedes **profundizar en la práctica con más autonomía**, y fluir en las posturas sin forzarlas.",
       ],
     },
     {
@@ -439,7 +439,7 @@ export const espacioCopy = {
     { q: "¿Puedo ver la sala antes?", a: "¡Claro que sí! Verás los horarios de visita abajo. Escríbenos antes para confirmar tu visita, ¡te esperamos!" },
     { q: "¿Cómo se reserva?", a: "Consúltanos la disponibilidad y los precios por mail. Se requiere un depósito del 50% para confirmar la reserva." },
   ],
-  emailPrefix: "Escríbenos en",
+  emailPrefix: "Escríbenos a",
   emailSuffix: "para consultar disponibilidad y precios.",
   emailSubject: "Reserva de sala",
   // Alt text for the page's photos, in the order the page shows them.
@@ -453,7 +453,7 @@ export const espacioCopy = {
     addressHeading: "Dirección",
     addressLines: ["Calle Girona 166, entresuelo 3", "Barcelona"],
     contactHeading: "Contacto",
-    visitsHeading: "Visitas espacio",
+    visitsHeading: "Visitas al espacio",
   },
   visits: ["Lunes 18:15 - 18:30", "Jueves 13:15 - 13:30", "Viernes 18:30 - 18:45"],
 };
@@ -469,7 +469,7 @@ export const colaboradoresCopy = {
   subtitle: "Conoce otras actividades que tienen lugar en Adarsha Yoga",
   activity: "Movimiento & Conciencia Pélvica",
   teacher: "con Raquel Jaroslavsky",
-  question: "¿Te sientes desconectada de tu pélvis?",
+  question: "¿Te sientes desconectada de tu pelvis?",
   body: [
     "Tu pelvis es el centro de tu vitalidad: un espacio de calma, fuerza y placer esperando a ser habitado.",
     "A menudo, esta parte de nuestro cuerpo queda olvidada o cargada de tensiones y memorias que no siempre sabemos cómo liberar.",
@@ -505,11 +505,11 @@ export const equipoCopy = {
     "Conoce al equipo de Adarsha Yoga: Laia Espejo Dotti, Kristoff Malejczuk y Raquel Jaroslavsky. Profesores cercanos que acompañan tu práctica a tu propio ritmo.",
   name: "Adarsha",
   sanskrit: "Ādarśa (आदर्श)",
-  meaning: ['"Adarsha" significa "espejo" en sánscrito.', "Adarsha Yoga: un estudio para observarse y transformarse desde adentro hacia fuera."],
+  meaning: ['"Adarsha" significa "espejo" en sánscrito.', "Adarsha Yoga: un estudio para observarse y transformarse desde dentro hacia fuera."],
   heading: "Quiénes somos",
   intro: "Cada uno de nosotros aporta su propia experiencia, sensibilidad y estilo, pero compartimos un mismo propósito: acompañarte en tu proceso con cuidado, respeto y de forma cercana.",
   invite:
-    "¿Te dedicas al movimiento consciente o a la salud holística? ¿Quieres formar parte de nuestro equipo de colaboradores? Ponte en contacto con nosotros; nos encantaría escuchar de ti.",
+    "¿Te dedicas al movimiento consciente o a la salud holística? ¿Quieres formar parte de nuestro equipo de colaboradores? Ponte en contacto con nosotros; nos encantaría saber de ti.",
   members: [
     { name: "Laia Espejo Dotti", role: "Profesora de Yoga", title: "Fundadora", href: "/bio-laia/", image: equipoLaia },
     { name: "Kristoff Malejczuk", role: "Profesor de Yoga", title: "Director de operaciones", href: "/bio-kristoff/", image: kristoffTeam },
@@ -541,9 +541,9 @@ export const bioCopy = {
           "Siempre he tenido una gran sensibilidad y, en muchos momentos, eso hacía que mi mente se llenara de pensamientos que me resultaban difíciles de manejar.",
           "Durante años, practiqué la misma secuencia de asanas en mi habitación, sin expectativas y con entrega.",
           "En el sentir de mi respiración encontré la calma que tanto necesitaba. El yoga se convirtió en mi refugio, en mi lugar seguro, en el pilar espiritual de mi vida.",
-          "En 2020, realicé mi primera formación de Hatha Vinyasa de 200h en la Escuela Mandiram y una formación de 50h de Filosofía del Yoga por Naren Herrero. Por primera vez en mi vida tenía la sensación de estar estudiando algo que me interesaba profundamente. Fue en ese momento cuando me di cuenta de quería ser profesora de yoga.",
-          "Entonces descubrí la práctica de Ashtanga Vinyasa, me cautivó el estilo Mysore: la autopráctica, la autonomia, el silencio. Después de un tiempo hice un intensivo con Petri Räisänen en Purple Valley Yoga Tenerife, donde me interesaron sobre todo sus ajustes terapéuticos, un día dijo \"el yoga es autoterapia\".",
-          "En 2022, completé 200h de formación de Yoga Integral en Filosofía, Psicología del Yoga y Practicas Avanzadas de Observación. Eso fue con Tomás Zorzo, uno de los profesores pioneros en la introducción del Ashtanga Vinyasa en España. Durante esta formación experiencial volví a conectar con mis raíces de Vini Yoga, me di cuenta del poder que tiene la práctica simple y de lo mucho que disfrutaba de practicar sin expectativas. También de la importancia de bailar y explorar caminos más somáticos.",
+          "En 2020, realicé mi primera formación de Hatha Vinyasa de 200h en la Escuela Mandiram y una formación de 50h de Filosofía del Yoga por Naren Herrero. Por primera vez en mi vida tenía la sensación de estar estudiando algo que me interesaba profundamente. Fue en ese momento cuando me di cuenta de que quería ser profesora de yoga.",
+          "Entonces descubrí la práctica de Ashtanga Vinyasa, me cautivó el estilo Mysore: la autopráctica, la autonomía, el silencio. Después de un tiempo hice un intensivo con Petri Räisänen en Purple Valley Yoga Tenerife, donde me interesaron sobre todo sus ajustes terapéuticos, un día dijo \"el yoga es autoterapia\".",
+          "En 2022, completé 200h de formación de Yoga Integral en Filosofía, Psicología del Yoga y Prácticas Avanzadas de Observación. Eso fue con Tomás Zorzo, uno de los profesores pioneros en la introducción del Ashtanga Vinyasa en España. Durante esta formación experiencial volví a conectar con mis raíces de Vini Yoga, me di cuenta del poder que tiene la práctica simple y de lo mucho que disfrutaba de practicar sin expectativas. También de la importancia de bailar y explorar caminos más somáticos.",
         ],
       },
       {
@@ -553,7 +553,7 @@ export const bioCopy = {
           "En mayo de 2022 fundé Adarsha Yoga, un estudio de yoga holístico. Este proyecto nació de mi necesidad de encontrar un lugar donde impartir todas mis clases, para poder acompañar el proceso de mis alumnos de forma más cercana, además de la ilusión de crear una red multidisciplinar dentro de la rama del yoga y terapias holísticas.",
           "Ese mismo año empecé a practicar con mi querido profesor Aleix Griñó. Marcó un antes y un después en mi práctica personal: a través del módulo \"Lo sutil mueve lo denso\", descubrí que lo que más me interesa son los aspectos energéticos de la práctica.",
           "Actualmente estoy practicando Hatha Vinyasa al estilo Mysore en Viveka Yoga Shala con mis profesores Sebastian Arbondo y Aleix Griñó, con los que he realizado la Formación de Profesores Hatha Vinyasa Yoga Nivel Intermedio.",
-          "Paralelamente, estoy cursando la formación de Terapia Gestalt en la Escuela Gestalt Barcelona, que después de tres intensos años finalizaré en Diciembre 2026. Para así profundizar en la psicología moderna y el potencial del crecimiento humano, podré acompañar mejor el proceso emocional y desarrollo personal de mis alumnos.",
+          "Paralelamente, estoy cursando la formación de Terapia Gestalt en la Escuela Gestalt Barcelona, que después de tres intensos años finalizaré en diciembre de 2026. Para así profundizar en la psicología moderna y el potencial del crecimiento humano, podré acompañar mejor el proceso emocional y desarrollo personal de mis alumnos.",
         ],
       },
     ],

@@ -31,7 +31,7 @@ const schema = {
 };
 ---
 
-<BaseLayout title={espacioCopy.pageTitle} description={espacioCopy.description}>
+<BaseLayout ogImagePath="/og-espacio.jpg" title={espacioCopy.pageTitle} description={espacioCopy.description}>
   <script type="application/ld+json" set:html={JSON.stringify(schema)} is:inline />
   <section class="space-title">
     <h1>{espacioCopy.heading}</h1>
