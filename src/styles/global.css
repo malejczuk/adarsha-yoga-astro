@@ -587,7 +587,10 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
   .practice-heading { min-height: 145px; }
   .practice-heading h2 { font-size: 28px; }
   .practice-cards { grid-template-columns: 1fr; }
+  /* On a phone each photo is centred behind its text (the wide-screen
+     offsets above would push it up). */
   .practice-card { min-height: 360px; }
+  .practice-card img, .practice-card:first-child img, .practice-card:nth-child(2) img, .practice-card:nth-child(3) img { top: 0; height: 100%; }
   /* On a phone the text comes first and the photo follows it. */
   .also-band img { order: 1; height: 460px; }
   .also-copy { padding: 60px 28px 70px; }
@@ -602,10 +605,13 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
   .yoga-question-band { padding-top: 64px; }
   .yoga-rhythm { grid-template-columns: 1fr; gap: 36px; padding: 64px 0; }
   .yoga-rhythm-copy h2 { font-size: 34px; }
-  .yoga-photo-stack { display: none; }
+  /* On a phone the class photo sits right under the question, above the list. */
+  .yoga-photo-stack { order: -1; }
+  .yoga-photo-stack img { height: 420px; }
   .class-photo { position: static; width: 100%; height: 420px; margin-bottom: 24px; }
   .space-details-inner { grid-template-columns: 1fr; gap: 45px; }
   .yoga-prices { gap: 30px; padding: 42px 20px 46px; }
+  .prices-cta { margin-top: 18px; }
   .price-columns { grid-template-columns: 1fr; gap: 30px; }
   .price-column { padding: 0; }
   .price-column + .price-column { border-left: 0; border-top: 1px solid rgba(var(--brown-rgb), .35); margin-left: 0; padding: 30px 0 0; }
