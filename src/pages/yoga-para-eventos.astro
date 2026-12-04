@@ -8,7 +8,9 @@ import { contact, oficinaCopy, images } from "../content/site";
     <img class="office-image" src={images.yogaOffice2.src} alt={oficinaCopy.imageAlt} />
     <div class="office-copy">
       <h1>{oficinaCopy.heading}</h1>
-      {oficinaCopy.body.map((item) => <p>{item}</p>)}
+      <p>{oficinaCopy.intro}</p>
+      <ul class="individual-list">{oficinaCopy.occasions.map((item) => <li><strong>{item.title}:</strong> {item.body}</li>)}</ul>
+      <p>{oficinaCopy.outro}</p>
       <p>{oficinaCopy.closingBefore} <a href={`mailto:${contact.email}`}>{contact.email}</a> {oficinaCopy.closingAfter}</p>
     </div>
   </section>

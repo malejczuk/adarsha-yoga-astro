@@ -12,5 +12,10 @@ export default defineConfig({
   // Cloudflare Images, and there is no KV-backed session store.
   adapter: cloudflare({ imageService: "compile" }),
   session: false,
+  // Old addresses that moved. The Cloudflare adapter turns these into
+  // permanent (301) redirects in the built _redirects file.
+  redirects: {
+    "/oficina": "/yoga-para-eventos/",
+  },
   integrations: [sitemap()]
 });

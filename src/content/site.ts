@@ -178,7 +178,7 @@ export const homeCopy = {
   practiceOptions: [
     { title: "Clases grupales", body: "Hatha Vinyasa, Yin somático, Yoga Integral, Fuerza y Movilidad y más.", cta: "Ver clases", href: "/yoga/#clases", image: homeGroup, alt: "Clases grupales de yoga en Adarsha Yoga, Barcelona" },
     { title: "Sesiones particulares", body: "Una sesión puntual o un acompañamiento continuo, a tu medida.", cta: "Saber más", href: "/sesiones-particulares/", image: homeIndividual, alt: "Sesión particular de yoga en Adarsha Yoga, Barcelona" },
-    { title: "Yoga en la oficina", body: "Para equipos que pasan el día sentados.", cta: "Saber más", href: "/oficina/", image: homeOficina, alt: "Yoga en la oficina con Adarsha Yoga" },
+    { title: "Yoga para tu evento", body: "Una sesión de yoga a medida para tu empresa, celebración o retiro.", cta: "Saber más", href: "/yoga-para-eventos/", image: homeOficina, alt: "Yoga en la oficina con Adarsha Yoga" },
   ],
   // The band that introduces what else happens in the studio. At the moment
   // that is Raquel's classes, which live on /colaboradores/.
@@ -323,16 +323,16 @@ export const yogaCopy = {
     },
   ],
   // Two teasers close /yoga/, one for each offer that has a page of its own:
-  // /sesiones-particulares/ and /oficina/.
+  // /sesiones-particulares/ and /yoga-para-eventos/.
   individualTeaserTitle: "Sesiones particulares",
   individualTeaser: "Una sesión puntual o un acompañamiento continuo, a tu medida.",
   individualTeaserCta: "Saber más",
   individualTeaserHref: "/sesiones-particulares/",
-  officeTeaserTitle: "Yoga en la oficina",
+  officeTeaserTitle: "Yoga para tu evento",
   officeTeaser:
-    "Llevamos el yoga, la meditación y la respiración consciente a tu oficina. Para equipos que pasan el día sentados: menos tensión, más movilidad y más claridad mental.",
+    "Llevamos el yoga, la meditación y la respiración consciente a tu evento. Para empresas, celebraciones y retiros: menos tensión, más conexión y un momento de presencia compartido.",
   officeTeaserCta: "Saber más",
-  officeTeaserHref: "/oficina/",
+  officeTeaserHref: "/yoga-para-eventos/",
 };
 
 // /sesiones-particulares/: one-to-one sessions. The studio calls these
@@ -355,21 +355,24 @@ export const individualesCopy = {
   imageAlt: "Sesión particular de yoga en Adarsha Yoga, Barcelona",
 };
 
-// /oficina/: yoga, meditation and breathing for companies. This copy used to
+// /yoga-para-eventos/ (was /oficina/, which redirects here): yoga, meditation and breathing for companies and events. This copy used to
 // close /yoga/, which now carries a short teaser that links here.
 export const oficinaCopy = {
-  pageTitle: "Yoga en la oficina para empresas en Barcelona | Adarsha Yoga",
+  pageTitle: "Yoga para eventos y empresas en Barcelona | Adarsha Yoga",
   description:
-    "Yoga, meditación y respiración consciente en tu oficina, en Barcelona. Clases para empresas que cuidan la salud física y mental de su equipo.",
-  heading: "Yoga en la oficina para la salud física y mental de tu equipo",
-  body: [
-    "La integración del yoga, la meditación y la respiración consciente en la oficina transforma el entorno laboral en un espacio de concentración y bienestar.",
-    "Al liberar las tensiones del sedentarismo y regular el sistema nervioso, el equipo recupera la movilidad física y la claridad mental necesarias para afrontar cada reto.",
-    "Cuidar la salud integral de los trabajadores cultiva una cultura de presencia y vitalidad.",
+    "Sesiones de yoga, meditación y respiración consciente a medida para empresas, celebraciones y retiros en Barcelona.",
+  heading: "Yoga para tu evento",
+  intro: "Llevamos el yoga, la meditación y la respiración consciente allí donde os reunáis.",
+  // A bulleted list, styled like the options on /sesiones-particulares/.
+  occasions: [
+    { title: "Para empresas", body: "una pausa que libera tensiones y devuelve la claridad al equipo." },
+    { title: "Para celebraciones", body: "una forma distinta de compartir y conectar en cumpleaños, despedidas o bodas." },
+    { title: "Para retiros", body: "una sesión que lleva la experiencia del retiro al cuerpo: presencia, respiración y conexión." },
   ],
+  outro: "Cada sesión se adapta al grupo, al espacio y al nivel de los participantes.",
   // The studio email from `contact` sits between these two, as a mailto link.
-  closingBefore: "¿Te interesa para tu equipo? Escríbenos a",
-  closingAfter: "y te contamos cómo podemos llevar el yoga a tu oficina.",
+  closingBefore: "Cuéntanos tu idea en",
+  closingAfter: "y te proponemos una sesión a medida.",
   imageAlt: "Yoga en la oficina para empresas",
 };
 
