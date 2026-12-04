@@ -1,29 +1,71 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { contact, espacioCopy, images } from "../content/site";
+import { contact, espacioCopy, images, localBusiness } from "../content/site";
+
+// The room as a Place inside the studio, and the FAQ, both for Google. The
+// FAQ markup repeats the questions shown on the page, as Google requires.
+const site = Astro.site!;
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Place",
+      "@id": new URL("/espacio/#sala", site).href,
+      name: "Sala de Adarsha Yoga",
+      description: espacioCopy.description,
+      url: new URL("/espacio/", site).href,
+      image: new URL(images.studioWide.src, site).href,
+      maximumAttendeeCapacity: 20,
+      amenityFeature: espacioCopy.included.map((name) => ({ "@type": "LocationFeatureSpecification", name, value: true })),
+      containedInPlace: { "@id": localBusiness.id },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: espacioCopy.faq.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a },
+      })),
+    },
+  ],
+};
 ---
 
 <BaseLayout title={espacioCopy.pageTitle} description={espacioCopy.description}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} is:inline />
   <section class="space-title">
     <h1>{espacioCopy.heading}</h1>
+    <p class="space-intro">{espacioCopy.intro}</p>
   </section>
-  <img class="space-hero" src={images.studioWide.src} alt="Adarsha Yoga" />
+  <img class="space-hero" src={images.studioWide.src} alt={espacioCopy.imageAlts.hero} />
   <section class="space-main">
     <div class="container">
       <div class="space-copy">
         {espacioCopy.body.map((item) => <p>{item}</p>)}
-        <ul>{espacioCopy.uses.map((item) => <li>{item}</li>)}</ul>
-        <p class="email">{espacioCopy.emailPrefix} <a href={`mailto:${contact.email}?subject=Alquiler sala`}>{contact.email}</a> {espacioCopy.emailSuffix}</p>
+        <h2>{espacioCopy.includedHeading}</h2>
+        <ul>{espacioCopy.included.map((item) => <li>{item}</li>)}</ul>
+        <h2>{espacioCopy.formatsHeading}</h2>
+        <ul>{espacioCopy.formats.map((item) => <li>{item}</li>)}</ul>
+        <h2>{espacioCopy.faqHeading}</h2>
+        <dl class="space-faq">
+          {espacioCopy.faq.map((item) => (
+            <>
+              <dt>{item.q}</dt>
+              <dd>{item.a}</dd>
+            </>
+          ))}
+        </dl>
+        <p class="email">{espacioCopy.emailPrefix} <a href={`mailto:${contact.email}?subject=${encodeURIComponent(espacioCopy.emailSubject)}`}>{contact.email}</a> {espacioCopy.emailSuffix}</p>
       </div>
       <div class="space-pair">
-        <img src={images.studioShelf.src} alt="Material de yoga en Adarsha Yoga" />
-        <img src={images.studioTall.src} alt="Luz natural en Adarsha Yoga" />
+        <img src={images.studioShelf.src} alt={espacioCopy.imageAlts.shelf} />
+        <img src={images.studioTall.src} alt={espacioCopy.imageAlts.tall} />
       </div>
     </div>
   </section>
   <section class="space-details">
     <div class="container space-details-inner">
-      <img src={images.studioDetail.src} alt="Detalle del estudio" />
+      <img src={images.studioDetail.src} alt={espacioCopy.imageAlts.detail} />
       <div>
         <h2>{espacioCopy.details.addressHeading}</h2><p>{espacioCopy.details.addressLines.map((line) => <>{line}<br /></>)}</p>
         <h2>{espacioCopy.details.contactHeading}</h2><p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>

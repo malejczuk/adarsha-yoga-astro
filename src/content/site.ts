@@ -50,7 +50,7 @@ export const siteMeta = {
   // Gràcia–Eixample border. Both names describe where it is, and people
   // nearby use both, so naming one would give up half of them. Leave both in.
   defaultTitle: "Estudio de yoga en Gràcia · Eixample | Adarsha Yoga",
-  description: "Adarsha Yoga es un estudio de yoga de barrio en Barcelona, junto al metro Verdaguer. Clases grupales, sesiones particulares, yoga en la oficina y alquiler de sala.",
+  description: "Adarsha Yoga es un estudio de yoga de barrio en Barcelona, junto al metro Verdaguer. Clases grupales, sesiones particulares, yoga para eventos y sala para talleres y formaciones.",
   navigationLabel: "Navegación principal",
   homeLabel: "Adarsha Yoga inicio",
   copyright: "© Adarsha Yoga 2026",
@@ -401,23 +401,54 @@ export const footerCopy = {
   },
 };
 
+// /espacio/: the room, for people who want to book it for their own
+// workshops, trainings or therapies. The studio cannot use the word
+// "alquiler", so the page is written around what people search for instead
+// (sala para talleres, formaciones, terapias, por horas). Prices are given
+// by email only. Details come from the "uso del espacio" document in Drive.
 export const espacioCopy = {
-  pageTitle: "Sala de yoga para eventos en Gràcia · Eixample | Adarsha Yoga",
+  pageTitle: "Sala para talleres, formaciones y terapias en Eixample | Adarsha Yoga",
   description:
-    "Alquila una sala de yoga de 50\u00a0m\u00b2 con luz natural junto al metro Verdaguer, en Barcelona. Ideal para formaciones, talleres, terapias y sesiones individuales.",
-  heading: "¿Buscas un lugar donde desarrollar tus proyectos?",
+    "Sala luminosa de 50\u00a0m\u00b2 junto al metro Verdaguer (L4/L5). Hasta 15 personas en clases o 20 sentadas. Por horas, jornadas o fines de semana, con material incluido.",
+  heading: "Una sala para tus talleres, formaciones y terapias",
+  intro: "¿Buscas un lugar donde desarrollar tus proyectos?",
   body: [
     "Adarsha Yoga es un estudio de 50\u00a0m\u00b2 con luz natural y totalmente equipado, junto al metro Verdaguer (L4/L5/T4). Abrimos nuestras puertas a profesionales holísticos, formadores de crecimiento personal y terapeutas del movimiento.",
   ],
-  uses: [
-    "Formaciones intensivas de fin de semana",
-    "Workshops y talleres",
-    "Constelaciones familiares",
-    "Sesiones individuales",
-    "Clases regulares en los horarios disponibles",
+  includedHeading: "Qué incluye la sala",
+  included: [
+    "50\u00a0m\u00b2 con luz natural, ventanas al exterior y buena ventilación",
+    "Hasta 15 personas en clases de movimiento, o 20 en formato sentado (meditación, constelaciones)",
+    "15 mantas, 15 bloques, 15 cinturones, 10 esterillas, 8 bolsters y altavoz bluetooth",
+    "Vestidor con banco y perchas, baño, calefacción y ventilador de techo",
+  ],
+  formatsHeading: "Formatos",
+  formats: [
+    "Eventos de 2 o 3 horas",
+    "Medias jornadas o días completos en fin de semana",
+    "Fines de semana completos y formaciones intensivas de viernes a domingo",
+    "Clases regulares semanales entre semana",
+    "Condiciones especiales para formaciones o ciclos de 6 meses o más",
+  ],
+  // Shown on the page and given to Google as FAQ markup by espacio.astro.
+  faqHeading: "Preguntas frecuentes",
+  faq: [
+    { q: "¿Cuántas personas caben?", a: "Hasta 15 personas en clases de movimiento y hasta 20 en formato sentado." },
+    { q: "¿Se puede reservar por horas?", a: "Sí, desde eventos de 2 horas, además de medias jornadas, días completos y fines de semana." },
+    { q: "¿Qué material está incluido?", a: "Mantas, bloques, cinturones, esterillas, bolsters y un altavoz bluetooth." },
+    { q: "¿Puedo ver la sala antes?", a: "Sí, en los horarios de visita que verás abajo, o escribiéndonos para acordar otro momento." },
+    { q: "¿Cómo se reserva?", a: "Consúltanos la disponibilidad por email; un depósito del 50% confirma la reserva." },
   ],
   emailPrefix: "Escríbenos en",
-  emailSuffix: "para reservas y más info.",
+  emailSuffix: "para consultar disponibilidad y precios.",
+  emailSubject: "Reserva de sala",
+  // Alt text for the page's photos, in the order the page shows them.
+  imageAlts: {
+    hero: "Sala para talleres con luz natural en Eixample, Barcelona",
+    shelf: "Material de yoga incluido en la sala: bloques, esterillas y bolsters",
+    tall: "Sala luminosa con ventanas al exterior en Adarsha Yoga",
+    detail: "Detalle de la sala de Adarsha Yoga junto al metro Verdaguer",
+  },
   details: {
     addressHeading: "Dirección",
     addressLines: ["Calle Girona 166, entresuelo 3", "Barcelona"],

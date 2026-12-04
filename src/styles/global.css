@@ -475,6 +475,13 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 .space-copy p + p { margin-top: 22px; }
 .space-copy ul { margin-top: 28px; list-style: disc inside; padding: 0; display: grid; gap: 10px; }
 .space-copy .email { margin-top: 28px; }
+/* Section headings in the room copy, and the FAQ as question / answer pairs. */
+.space-intro { margin-top: 14px; font: 400 20px/1.4 var(--display); color: var(--brown); }
+.space-copy h2 { margin-top: 44px; font: 400 26px/1.3 var(--display); color: var(--brown); }
+.space-copy h2 + ul { margin-top: 16px; }
+.space-faq { margin-top: 16px; }
+.space-faq dt { margin-top: 18px; font-weight: 500; }
+.space-faq dd { margin: 4px 0 0; }
 .space-wide { height: 300px; margin-top: 92px; object-fit: cover; }
 .space-details { background: #f6f3f0; padding: 75px 0; }
 .space-details-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
