@@ -22,7 +22,7 @@ import homeGroup from "../../assets/home-card-mano.jpg";
 import homeIndividual from "../../assets/home-card-pies.jpg";
 import homeEcosystem from "../../assets/SWEARxEspai Adarsha-39.jpg";
 import homeOficina from "../../assets/home-card-manos.jpg";
-import yogaOffice2 from "../../assets/yoga-office-2.jpg";
+import yogaOffice2 from "../../assets/yoga-eventos.jpg";
 import yogaHathaVinyasa from "../../edited/DE_01641.jpg";
 import yogaHathaDinamico from "../../edited/DE_02097.jpg";
 import yogaIntegral from "../../assets/SWEARxEspai Adarsha-50.jpg";
@@ -373,7 +373,7 @@ export const oficinaCopy = {
   // The studio email from `contact` sits between these two, as a mailto link.
   closingBefore: "Cuéntanos tu idea en",
   closingAfter: "y te proponemos una sesión a medida.",
-  imageAlt: "Yoga en la oficina para empresas",
+  imageAlt: "Sesión de yoga de Adarsha Yoga en un evento al aire libre en Barcelona",
 };
 
 export const footerCopy = {
