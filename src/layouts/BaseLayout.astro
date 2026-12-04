@@ -9,12 +9,14 @@ import "../styles/global.css";
 const {
   title = siteMeta.defaultTitle,
   description = siteMeta.description,
+  ogImagePath = "/og-image.jpg",
 } = Astro.props;
 
 // Self-referencing canonical. espaiadarsha.com still resolves and redirects,
 // and the booking widget appends query strings, so every page says plainly
 // which URL is the real one. Astro.site is set in astro.config.mjs.
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL(ogImagePath, Astro.site).href;
 ---
 
 <!doctype html>
@@ -29,6 +31,21 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
     <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=3" />
     <link rel="apple-touch-icon" href="/favicon.png?v=3" />
     <title>{title}</title>
+    {/* Share preview for WhatsApp, Instagram, Facebook and X. The default is
+        the /horario/ photo (boat pose), cropped to 1200x630; a page can pass
+        its own ogImagePath, as /espacio/ and /equipo/ do. */}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Adarsha Yoga" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Práctica de yoga en la sala de Adarsha Yoga, Barcelona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImage} />
     <StructuredData />
   </head>
   <body>
