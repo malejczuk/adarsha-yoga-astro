@@ -166,9 +166,9 @@ export const homeCopy = {
   // body is "Yoga como práctica", moved here from the top of /yoga/.
   title: "Adarsha Yoga. Yoga como práctica.",
   body: [
-    "Hoy en día es fácil encontrar yoga como ejercicio. Tiene sus beneficios y sus límites. Empieza cuando desenrollas tu esterilla y termina cuando la recoges.",
-    "Por otro lado: la práctica. Una práctica se extiende a toda la vida. Es la forma de vivir en el mundo, de relacionar con el cuerpo, la respiración y la mente.",
-    "En Adarsha, volvemos a la base: yoga como práctica. Vas a volver más fuerte, flexible y móvil. Según la clase, tendrás agujetas el día siguiente. Pero ese trabajo no va solo: es parte de un camino hacia más equilibrio, más claridad y más calma.",
+    "Hoy en día, es fácil encontrar el yoga como ejercicio. En Adarsha, volvemos a las raíces: yoga como práctica.",
+    "Una práctica se extiende a toda la vida. Es la forma de vivir en el mundo, de conectar con el cuerpo, con la respiración y con la mente.",
+    "Con nosotros, vas a volverte más fuerte, flexible y ágil. Pero ese trabajo no va solo: forma parte de un camino hacia el autoconocimiento.",
   ],
   scheduleCta: "HORARIO",
   scheduleHref: "/horario/#horario",
