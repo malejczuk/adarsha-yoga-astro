@@ -103,8 +103,8 @@ export const localBusiness = {
   locality: "Barcelona",
   region: "Barcelona",
   country: "ES",
-  // Per class: a ten-class bono works out at 15 € and a drop-in is 20 €.
-  priceRange: "€15–€20",
+  // Per class: a ten-class bono works out at 15 € and a drop-in is 25 €.
+  priceRange: "€15–€25",
   currency: "EUR",
   // The hours the studio is open, which are the hours classes run. These
   // DUPLICATE the schedule on /horario/ and will go stale the moment the
@@ -308,7 +308,7 @@ export const yogaCopy = {
       items: [
         "Mensualidad 5 clases / mes: 65\u00a0€",
         "Mensualidad ilimitada: 90\u00a0€",
-        "Clase suelta: 20\u00a0€",
+        "Clase suelta: 25\u00a0€",
         "Bono 3 clases: 50\u00a0€",
         "Bono 10 clases: 150\u00a0€",
       ],
