@@ -145,7 +145,8 @@ export const images = {
 };
 
 export const bannerCopy = {
-  text: "🪷 ¡Bienvenida/o! ¿Eres alumna/o nueva/o? Consulta nuestro horario y reserva tu primera clase aquí 🌞\u00a0→",
+  // "\n" starts a new line in the strip; \u00a0 keeps the date phrase together on phones.
+  text: "🎄 Bon Nadal! Cerramos por Navidad del 23/12 al 3/1.\nVolvemos la semana del 4/1 con horario reducido. ¡Y\u00a0el\u00a011/1\u00a0estrenamos nuevo horario! ✨",
   // #horario, the schedule at the top of the page, not #reserva, the booking
   // widget below it: the banner's own words send people to the schedule first.
   href: "/horario/#horario",
