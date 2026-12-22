@@ -66,7 +66,7 @@ p, h1, h2, h3, h4, h5, h6 { margin: 0; }
 /* The link spans the full strip rather than just the text, so hovering anywhere
    in the band inverts it the way the outline buttons invert. The side padding
    keeps the text itself within the page width. */
-.site-banner a { display: block; padding: 11px max(20px, calc((100% - var(--page)) / 2)); color: var(--brown); font-size: 14px; line-height: 1.4; text-decoration: none; text-wrap: balance; transition: background-color .2s ease, color .2s ease; }
+.site-banner a { display: block; padding: 11px max(20px, calc((100% - var(--page)) / 2)); color: var(--brown); font-size: 14px; line-height: 1.4; text-decoration: none; white-space: pre-line; text-wrap: balance; transition: background-color .2s ease, color .2s ease; }
 .site-banner a:hover { background: var(--brown); color: var(--white); }
 
 .site-header { height: 243px; background: #fff; }
